@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+verification-*/
+assets/
+evidence-*/
+.DS_Store

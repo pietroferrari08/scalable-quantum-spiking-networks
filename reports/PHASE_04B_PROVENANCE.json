@@ -1,0 +1,94 @@
+{
+  "allocation": {
+    "archive_inclusive_forecast_bytes": 5904924595,
+    "authorization_sha256": "02cb8dbdd759eb602066fc19370304242384438d73d55930251c6645c9fcbf9b",
+    "custody_sha256": "0027e36fae61c18b990ec5b2ba1a19f9401d8dd066560ab623e993605c4214a4",
+    "execution_deadline_ns": 4091630499990250,
+    "fingerprint": "858927c9849a4c4d366253ce5162aaa17f15a11177913a2ca7f6c900d08a1af3",
+    "phase_actual_ceiling_s": 21600,
+    "registry_sha256": "5440c4b0dbfbe9209b4f0ab0320e730d5df9b1695ebe88825aa16a2a43c8cef8",
+    "source_revision": "49f7c57efa6dbd4604f9933f5b87d4a8181b37f5",
+    "start": {
+      "continuous_ns": 4070030499990250,
+      "monotonic_ns": 1211390929828708,
+      "utc": "2026-11-28T08:26:22.044+00:00"
+    }
+  },
+  "audit_s": 41.562075583962724,
+  "closure": {
+    "end": {
+      "continuous_ns": 4071113014838666,
+      "cpu_ns": 225548518,
+      "free_bytes": 40944099328,
+      "kind": "allocation_end",
+      "monotonic_ns": 1212441369520375,
+      "project_disk_bytes": 5693554688,
+      "reason": null,
+      "status": "complete",
+      "supervisor_rss": 25034752,
+      "tree_rss": 25034752,
+      "utc": "2026-11-28T08:44:24.563+00:00",
+      "worker_rss": 0
+    },
+    "family_worker_wall_s": {
+      "C": 276.91922887600003,
+      "D": 302.683222367,
+      "adaptive": 80.734194414,
+      "echo": 62.064802580000006,
+      "lif": 74.68189253999999,
+      "nonlinear": 80.61071616600002,
+      "reset": 35.713026165
+    },
+    "reason": null,
+    "status": "complete",
+    "wall_s": 1082.514848416
+  },
+  "completeness": {
+    "archive_restorations": 544,
+    "cells": 544,
+    "draws": 16,
+    "heads": 35168,
+    "packed_count_decisions": 467189688,
+    "recomputed_witness_decisions": 1341440,
+    "reconstructed_primary_pairs": 16
+  },
+  "custody": {
+    "authorization_sha256": "02cb8dbdd759eb602066fc19370304242384438d73d55930251c6645c9fcbf9b",
+    "cells": 544,
+    "draws": 16,
+    "freeze_sha256": "666f470b40299da38ff326245639c35e5c5dd048c6de0820f9b245d591801b17",
+    "issued_utc": "2026-11-28T08:26:12.605+00:00",
+    "no_development_or_rehearsal_overlap": true,
+    "registry_sha256": "5440c4b0dbfbe9209b4f0ab0320e730d5df9b1695ebe88825aa16a2a43c8cef8",
+    "score_data_exported": false,
+    "state": "registered before execution",
+    "unique_split_hashes": 32
+  },
+  "descriptive_counts_sha256": "f8757bfc3f22ff40059348755866dd776a632883d8014a0302f0409527004378",
+  "files": {
+    "PHASE_04B_ARCHIVES.json": "01e7076c4395db77c539b4a3edf2392d621da20981d8412917a6e50d9387554e",
+    "PHASE_04B_EVENTS.jsonl.gz": "d403299f8e72e4982bb9da1c69dc8bd916cd8f2d9aec8823872e1feb0677ac16",
+    "PHASE_04B_STATISTICS.json": "d8d639a34a28f7719111bb6179129922ca0157fbe98de867f12cbeaf0c1e1084",
+    "phase04b_population.svg": "5330eb65e417ee77730fa41d2d52b2bf1854cddb660e33b70406efeb81917739",
+    "phase04b_primary.svg": "f5355f173dd75b143a894c29e047edb43f294c96dafd519f8a8bf503bc0dd66e",
+    "phase04b_scaling.svg": "c70128220b0433b5fd331add81ee4311cdda6f55cd5ec1b03a10a9c022bd898b"
+  },
+  "resources": {
+    "actual_family_worker_wall_s": {
+      "C": 276.91922887600003,
+      "D": 302.683222367,
+      "adaptive": 80.734194414,
+      "echo": 62.064802580000006,
+      "lif": 74.68189253999999,
+      "nonlinear": 80.61071616600002,
+      "reset": 35.713026165
+    },
+    "archive_inclusive_forecast_bytes": 5904924595,
+    "conservative_peak_rss_bytes": 425066496,
+    "elapsed_watchdog_s": 1082.514848416,
+    "max_sampled_project_bytes": 5693554688,
+    "min_sampled_free_bytes": 40102178816,
+    "packed_archive_bytes": 903394250,
+    "uncompressed_hdf5_bytes": 3083189977
+  }
+}

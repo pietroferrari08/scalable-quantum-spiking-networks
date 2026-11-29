@@ -1,0 +1,156 @@
+{
+  "status": "proposal at Phase 02 review; freeze and held-out access require subsequent releases",
+  "primary_widths": [
+    16,
+    32,
+    64
+  ],
+  "primary_replicates": 16,
+  "shd_replicates": 8,
+  "provisional_margin_pp": 2,
+  "primary_interpretation_gate_passed": false,
+  "shd_reservoir_timing_gate_passed": false,
+  "shd_supervised_timing_gate_passed": false,
+  "selected_blocks": {
+    "xor": "core",
+    "shd": "core",
+    "SNN": "core"
+  },
+  "reservoirs": {
+    "xor": {
+      "C": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.01,
+          "products": false
+        },
+        "selection_accuracy": 0.5004340277777778,
+        "index": 6
+      },
+      "D": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.01,
+          "products": false
+        },
+        "selection_accuracy": 0.5004340277777778,
+        "index": 6
+      },
+      "lif": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5071614583333334,
+        "index": 11
+      },
+      "adaptive": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5088975694444444,
+        "index": 3
+      },
+      "nonlinear": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.5128038194444444,
+        "index": 8
+      },
+      "echo": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.75,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.5746527777777778,
+        "index": 12
+      },
+      "qlif": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.75,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5210503472222222,
+        "index": 15
+      }
+    },
+    "shd": {
+      "C": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.18798565451285118,
+        "index": 8
+      },
+      "D": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.18798565451285118,
+        "index": 8
+      },
+      "adaptive": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.228332337118948,
+        "index": 11
+      },
+      "echo": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.001,
+          "products": false
+        },
+        "selection_accuracy": 0.3179916317991632,
+        "index": 5
+      }
+    }
+  },
+  "supervised": {
+    "lr": 0.001,
+    "decay": 0.0001,
+    "rec_scale": 1.0,
+    "epochs": 3,
+    "selection_accuracy": 0.19585574815700338,
+    "index": 12
+  },
+  "speech_width": 32,
+  "held_out_data_accesses": 0
+}

@@ -1,0 +1,195 @@
+{
+  "status": "REVIEW ONLY \u2014 no freeze or evaluation release",
+  "lag1_recommended": false,
+  "lag1_candidate": {
+    "generator": "original 24 fair-bit sequence with equal 4/8-operand strata",
+    "target_bin_zero_based": 22,
+    "read_bin_zero_based": 23,
+    "feature": "last sampled spike vector",
+    "decoder": "train-standardized affine ridge, lower class ID on ties",
+    "widths": [
+      16,
+      32,
+      64
+    ],
+    "persistent_qubits": 1,
+    "fit_n": 1024,
+    "evaluation_n": 1024,
+    "replicates": 16,
+    "interaction": "(C64-D64)-(C16-D16) in percentage points",
+    "margin_pp": 2,
+    "margin_status": "provisional",
+    "settings": {
+      "C": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.01,
+          "products": false
+        },
+        "selection_accuracy": 0.5004340277777778,
+        "index": 6
+      },
+      "D": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.01,
+          "products": false
+        },
+        "selection_accuracy": 0.5004340277777778,
+        "index": 6
+      },
+      "lif": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5071614583333334,
+        "index": 11
+      },
+      "adaptive": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5088975694444444,
+        "index": 3
+      },
+      "nonlinear": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.5128038194444444,
+        "index": 8
+      },
+      "echo": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.75,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.5746527777777778,
+        "index": 12
+      },
+      "qlif": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.75,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.5210503472222222,
+        "index": 15
+      }
+    },
+    "inference": "Two-sided paired Student-t interval, whole-vector paired bootstrap sensitivity (20,000); require complete keyed rows",
+    "switch_authorized": false
+  },
+  "original_4_8_xor": "Retain fixed stress test and all prior evidence. No protocol change approved.",
+  "retained_shd": {
+    "role": "descriptive secondary, no new SHD execution",
+    "width": 32,
+    "paired_model_draws": 8,
+    "binning": "original 10 ms and 70-channel-group occupancy",
+    "settings": {
+      "C": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.18798565451285118,
+        "index": 8
+      },
+      "D": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.0001,
+          "products": false
+        },
+        "selection_accuracy": 0.18798565451285118,
+        "index": 8
+      },
+      "adaptive": {
+        "config": {
+          "label": "core",
+          "g": 1.5,
+          "r": 0.25,
+          "penalty": 0.1,
+          "products": false
+        },
+        "selection_accuracy": 0.228332337118948,
+        "index": 11
+      },
+      "echo": {
+        "config": {
+          "label": "core",
+          "g": 0.5,
+          "r": 0.75,
+          "penalty": 0.001,
+          "products": false
+        },
+        "selection_accuracy": 0.3179916317991632,
+        "index": 5
+      }
+    },
+    "same_input_static": {
+      "lambda": 0.1,
+      "cyclic_products": true
+    },
+    "four_window_control": {
+      "windows": 4,
+      "lambda": 0.1,
+      "cyclic_products": false
+    },
+    "supervised_context": {
+      "lr": 0.001,
+      "decay": 0.0001,
+      "rec_scale": 1.0,
+      "epochs": 3,
+      "selection_accuracy": 0.19585574815700338,
+      "index": 12
+    },
+    "supervised_adequacy": "failed",
+    "reporting": "Ordered and shuffled as development evidence. If later authorized, preserve static and window heads and report class and known/unseen speaker summaries plus model-draw uncertainty."
+  },
+  "forecast": {
+    "previous_envelope_s": 69262.36339649979,
+    "phase00_probe_allowance_s": 1,
+    "diagnostics_measured_s": 175.33771483390592,
+    "diagnostics_cpu_s": 172.952705,
+    "diagnostic_qa_allowance_s": 60,
+    "prior_2x_evaluation_s": 1056.9380007498075,
+    "additional_candidate_heads_2x_s": 0.7866225391626358,
+    "full_envelope_s": 69499.48773387285,
+    "reserves_s": {
+      "replay_audit": 36000,
+      "contingency": 28800
+    },
+    "prior_phase02_elapsed_s": 2355.425395749975,
+    "peak_single_process_rss_bytes": 107118592,
+    "new_disk_bytes": 1094062080,
+    "free_disk_bytes": 47923200000,
+    "fits_caps": true
+  }
+}

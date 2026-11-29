@@ -1,0 +1,81 @@
+{
+  "confirmation_complete": "4b4f21458b51c5ff5a5b582b2f3031dff0d2fae8",
+  "evidence_bundle_version": "1.0.0-rc.1",
+  "final_ai_review": "1c8e7bc80d71",
+  "production_freeze": "49f7c57efa6dbd4604f9933f5b87d4a8181b37f5",
+  "sanitized_copies": {
+    "EXPERIMENT_PROTOCOL.md": {
+      "private_sha256": "e9268a91c52a1a8df8665e8d81003412aa7b3b2b449585227d1c21ab9fe4c424",
+      "public_sha256": "24b74410bd3c612e39025c3301ddfba1d47c820b82db0963f43ce9e21f14a9c9"
+    },
+    "RESEARCH_ROADMAP.md": {
+      "private_sha256": "e39316fac78171bca786c020c50c2090e2fb15a16c36385d3752cad6aecfc960",
+      "public_sha256": "b5912c7c76acb8715ba9cddbcef0f34b7bb3c93c8247b53bc2302dd47b0b1d9c"
+    },
+    "reports/FINAL_SCIENTIFIC_REVIEW.md": {
+      "private_sha256": "37e281a6316dadcfd89e0e26c5eb9d625f5027945682fbe2d5682c8dc4b3a8a4",
+      "public_sha256": "57af5ccf611bb3c619f47bd8fe61a4c4ccd2e5b56cc38f1bc5d1db6caa17a70f"
+    },
+    "reports/PHASE_00_REPORT.md": {
+      "private_sha256": "240a4ea5f3e87f161ac55c6ee66a09648f73c5e67124d6444ce074c9123febfc",
+      "public_sha256": "f7c3a7b6011fcba3be5271947d40bfda3cfbe42cfe95e377ff30b3e35423210b"
+    },
+    "reports/PHASE_02B_REVIEW.md": {
+      "private_sha256": "d1bb00f16a0bb995fc7e1edb72e333fd02c067eebae1cf8806bdd6c987d254b5",
+      "public_sha256": "587de623686dd1f1ad56ac9d3ddd89e29bafbd4c8eb2a64896806e057676b696"
+    },
+    "reports/PHASE_02_REVIEW.md": {
+      "private_sha256": "a0fa71c36da767630f2beb6340555916078cdf12a37800794673e1f812f19d25",
+      "public_sha256": "ed963412c6998d2ad812198b045ffc66509662b777651255b4a4b8369941b214"
+    },
+    "reports/PHASE_03A_EXTENSION_TIMINGS.jsonl.gz": {
+      "private_sha256": "bd49d4afbbc7e826d4506761bf13f06dc7733a3773ee0cf439c6cf6e4a0e0707",
+      "public_sha256": "4a262b47cc64f2a7619fe8393b9c74d75aa8effc3c38090f6578ae6c97b2c743"
+    },
+    "reports/PHASE_03A_REVIEW.md": {
+      "private_sha256": "3839abce200c5551970db46bccd28617e4316f4e6040169ef3ea648b0ef50828",
+      "public_sha256": "b14a81435058a428d92d8a0f3b1f8aaa444f3167858c772f414b329b50b1f785"
+    },
+    "reports/PHASE_03B_EXECUTION.jsonl.gz": {
+      "private_sha256": "66988f9408eca7bc1744a5ff3e0a232d65244a98ee15d8cf6092c0e36d779095",
+      "public_sha256": "6a6fe5fbea1df9b5c7b1566b7ccc1f3ec2751347fc76843a9c7b2badf61b1f8f"
+    },
+    "reports/PHASE_03B_PROVENANCE.json": {
+      "private_sha256": "5b7f27fb2196062db36e0f4064af8603ca587dd63eba8070b17a454c0a8ee7fc",
+      "public_sha256": "4b8e8fa9a23ab5ceb87199ad16eaa4b6d0ba625d7889f3879430cf873f3ec58a"
+    },
+    "reports/PHASE_03B_REVIEW.md": {
+      "private_sha256": "6095e6efae701143ac85799ecfbd1e6df9d4cda9f7c4336e2029643aeafc406d",
+      "public_sha256": "2191ee9eaca76bf0ec3641e94a46f1f4610d7bf6c73db1dc0ab7f031354d81db"
+    },
+    "reports/PHASE_04A_CANDIDATE.json": {
+      "private_sha256": "d8141de9ce063ec59e153a2354e0ecd9a36797058e326c6b901d928b75f8e8ea",
+      "public_sha256": "1b7cee81d9bb84997f506a06dd05434079027ee1f09729b909716a0611aa28b6"
+    },
+    "reports/PHASE_04A_EVENTS.jsonl.gz": {
+      "private_sha256": "16749d467b97bb6588e0650859e0f1d7ec95b09c8f031374224ec833836fecdc",
+      "public_sha256": "007042aa21925a2eb4337fda9f265241946ff950bd926faea95c1a5579479f6b"
+    },
+    "reports/PHASE_04A_REHEARSAL.json": {
+      "private_sha256": "ba95ac1070ee3f80dd22003bd3f3f96047e9a83d1a833f78d68ffeb21c2fee45",
+      "public_sha256": "52aa63e32204e80d867ea8868f9f578a3b9e209075858ecd2601e0eea3d2731d"
+    },
+    "reports/PHASE_04B_AUTHORIZATION.json": {
+      "private_sha256": "02cb8dbdd759eb602066fc19370304242384438d73d55930251c6645c9fcbf9b",
+      "public_sha256": "ed2fbc898212dce433547a78a38f4273f9a4144bfbba2052a0319f91dbff4e30"
+    },
+    "reports/PHASE_04B_EVENTS.jsonl.gz": {
+      "private_sha256": "d403299f8e72e4982bb9da1c69dc8bd916cd8f2d9aec8823872e1feb0677ac16",
+      "public_sha256": "54b0f2aaef9da459faaca4ac0cbf0ef070ee75068d7718ccc965e777c021ea90"
+    },
+    "reports/PHASE_04B_FREEZE.json": {
+      "private_sha256": "666f470b40299da38ff326245639c35e5c5dd048c6de0820f9b245d591801b17",
+      "public_sha256": "fe41a76270be9458cb79581e2748f08ac5c6eec8b989277d4ea997df28902dab"
+    },
+    "reports/PHASE_04B_PROVENANCE.json": {
+      "private_sha256": "42187265f5718733a3e26571fd8d152a6b43404db95c1837b9d1b27e155ae938",
+      "public_sha256": "895cea67a99a254cae483dc7095583b636b77d8b2e83bbdc2b631171efb7bf56"
+    }
+  },
+  "version": "1.0.1"
+}

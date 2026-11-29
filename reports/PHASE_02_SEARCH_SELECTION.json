@@ -1,0 +1,532 @@
+{
+  "xor": {
+    "core": {
+      "matched": {
+        "C": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.75,
+            "penalty": 0.01,
+            "products": false
+          },
+          "selection_accuracy": 0.5004340277777778,
+          "index": 6
+        },
+        "D": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.75,
+            "penalty": 0.01,
+            "products": false
+          },
+          "selection_accuracy": 0.5004340277777778,
+          "index": 6
+        },
+        "lif": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5071614583333334,
+          "index": 11
+        },
+        "adaptive": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5088975694444444,
+          "index": 3
+        },
+        "nonlinear": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.5128038194444444,
+          "index": 8
+        },
+        "echo": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.75,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.5746527777777778,
+          "index": 12
+        },
+        "qlif": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.75,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5210503472222222,
+          "index": 15
+        }
+      },
+      "separate_arm": {
+        "C": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.01,
+            "products": false
+          },
+          "selection_accuracy": 0.5036892361111112,
+          "index": 10
+        },
+        "D": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.75,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.5080295138888888,
+          "index": 4
+        },
+        "lif": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5071614583333334,
+          "index": 11
+        },
+        "adaptive": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5088975694444444,
+          "index": 3
+        },
+        "nonlinear": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.5128038194444444,
+          "index": 8
+        },
+        "echo": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.75,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.5746527777777778,
+          "index": 12
+        },
+        "qlif": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.75,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.5210503472222222,
+          "index": 15
+        }
+      }
+    },
+    "screen": {
+      "matched": {
+        "C": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.1,
+            "products": true
+          },
+          "selection_accuracy": 0.5066189236111112,
+          "index": 3
+        },
+        "D": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.1,
+            "products": true
+          },
+          "selection_accuracy": 0.5066189236111112,
+          "index": 3
+        },
+        "lif": {
+          "config": {
+            "label": "tonic",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.517578125,
+          "index": 29
+        },
+        "adaptive": {
+          "config": {
+            "label": "fine",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.5177951388888888,
+          "index": 8
+        },
+        "nonlinear": {
+          "config": {
+            "label": "time_alternative",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.5184461805555556,
+          "index": 12
+        },
+        "echo": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.576171875,
+          "index": 2
+        },
+        "qlif": {
+          "config": {
+            "label": "encoding",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.5217013888888888,
+          "index": 6
+        }
+      },
+      "separate_arm": {
+        "C": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.1,
+            "products": true
+          },
+          "selection_accuracy": 0.5104166666666666,
+          "index": 3
+        },
+        "D": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.5101996527777778,
+          "index": 0
+        },
+        "lif": {
+          "config": {
+            "label": "tonic",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.517578125,
+          "index": 29
+        },
+        "adaptive": {
+          "config": {
+            "label": "fine",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.5177951388888888,
+          "index": 8
+        },
+        "nonlinear": {
+          "config": {
+            "label": "time_alternative",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.5184461805555556,
+          "index": 12
+        },
+        "echo": {
+          "config": {
+            "label": "anchor",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.576171875,
+          "index": 2
+        },
+        "qlif": {
+          "config": {
+            "label": "encoding",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.5217013888888888,
+          "index": 6
+        }
+      }
+    }
+  },
+  "shd": {
+    "core": {
+      "matched": {
+        "C": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.18798565451285118,
+          "index": 8
+        },
+        "D": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.18798565451285118,
+          "index": 8
+        },
+        "adaptive": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.228332337118948,
+          "index": 11
+        },
+        "echo": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.75,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.3179916317991632,
+          "index": 5
+        }
+      },
+      "separate_arm": {
+        "C": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.01,
+            "products": false
+          },
+          "selection_accuracy": 0.185694361426579,
+          "index": 10
+        },
+        "D": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.0001,
+            "products": false
+          },
+          "selection_accuracy": 0.19047619047619047,
+          "index": 8
+        },
+        "adaptive": {
+          "config": {
+            "label": "core",
+            "g": 1.5,
+            "r": 0.25,
+            "penalty": 0.1,
+            "products": false
+          },
+          "selection_accuracy": 0.228332337118948,
+          "index": 11
+        },
+        "echo": {
+          "config": {
+            "label": "core",
+            "g": 0.5,
+            "r": 0.75,
+            "penalty": 0.001,
+            "products": false
+          },
+          "selection_accuracy": 0.3179916317991632,
+          "index": 5
+        }
+      }
+    },
+    "screen": {
+      "matched": {
+        "C": {
+          "config": {
+            "label": "local",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.19555688384140266,
+          "index": 26
+        },
+        "D": {
+          "config": {
+            "label": "local",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.19555688384140266,
+          "index": 26
+        },
+        "adaptive": {
+          "config": {
+            "label": "tonic",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.2372982665869695,
+          "index": 30
+        },
+        "echo": {
+          "config": {
+            "label": "encoding",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.3638174935246065,
+          "index": 6
+        }
+      },
+      "separate_arm": {
+        "C": {
+          "config": {
+            "label": "local",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.19346483363219766,
+          "index": 26
+        },
+        "D": {
+          "config": {
+            "label": "local",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.19764893405060768,
+          "index": 26
+        },
+        "adaptive": {
+          "config": {
+            "label": "tonic",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.2372982665869695,
+          "index": 30
+        },
+        "echo": {
+          "config": {
+            "label": "encoding",
+            "g": 1,
+            "r": 0.5,
+            "penalty": 0.001,
+            "products": true
+          },
+          "selection_accuracy": 0.3638174935246065,
+          "index": 6
+        }
+      }
+    }
+  },
+  "snn": {
+    "core": {
+      "lr": 0.001,
+      "decay": 0.0001,
+      "rec_scale": 1.0,
+      "epochs": 3,
+      "selection_accuracy": 0.19585574815700338,
+      "index": 12
+    },
+    "screen": {
+      "lr": 0.003,
+      "decay": 0.0,
+      "rec_scale": 1.0,
+      "epochs": 36,
+      "selection_accuracy": 0.266985455269974,
+      "index": 15
+    }
+  }
+}

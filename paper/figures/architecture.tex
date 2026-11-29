@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\sffamily\small,
+    box/.style={draw=Ink!65,rounded corners=2pt,fill=white,align=center,inner xsep=5pt,inner ysep=6pt},
+    tag/.style={font=\sffamily\footnotesize,text=Ink,align=center},path/.style={->,semithick,draw=Ink}]
+  \node[box] (drive) at (0,0) {Drive $h_{i,t}$\\[-1pt]from input and spikes};
+  \node[box,fill=Accent!7] (unit) at (3.55,0) {Local circuit $U_i(h_{i,t})$\\[-1pt]Ancilla and memory};
+  \node[box] (measure) at (7.02,0) {Measure ancilla\\[-1pt]$K_y\rho K_y^\dagger$, $p_y$};
+  \node[box,fill=Accent!7] (spike) at (10.02,0) {Committed bit\\[-1pt]$s_{i,t}\in\{0,1\}$};
+  \node[box] (p) at (13,0) {Exact $p_{1,i,t}$\\[-1pt]Simulator readout};
+  \node[box,fill=Accent!7] (boundary) at (6.10,-1.6) {Sampled posterior $F_s/p_s$\\[-1pt]Boundary: $\mathcal I$ (C) or $\mathcal D$ (D)};
+  \node[tag] at (11.5,-1.58) {At bin 23, mask either tier\\and score separately fitted heads};
+  \draw[path] (drive) -- (unit);
+  \draw[path] (unit) -- (measure);
+  \draw[path] (measure) -- (spike);
+  \draw[path,dashed] (measure.north) |- (8,.78) -- (13,.78) -- (p.north);
+  \draw[path,preaction={draw=white,line width=3pt,-}] (spike.north) -- (10.02,1.34) --
+      node[midway,above,tag]{Classical recurrence, one-bin delay} (0,1.34) -- (drive.north);
+  \draw[path] (measure.south) -- ++(0,-.35) -| (boundary.north);
+  \draw[path] (boundary.west) -| (unit.south);
+\end{tikzpicture}

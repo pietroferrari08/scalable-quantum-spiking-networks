@@ -1,0 +1,178 @@
+{
+  "base": "b843c82",
+  "cohort": "phase02b-v1",
+  "draws": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06"
+  ],
+  "matrix": [
+    [
+      16,
+      "C",
+      "closed"
+    ],
+    [
+      16,
+      "C",
+      "open"
+    ],
+    [
+      16,
+      "D",
+      "closed"
+    ],
+    [
+      16,
+      "D",
+      "open"
+    ],
+    [
+      32,
+      "C",
+      "closed"
+    ],
+    [
+      32,
+      "C",
+      "open"
+    ],
+    [
+      32,
+      "D",
+      "closed"
+    ],
+    [
+      32,
+      "D",
+      "open"
+    ],
+    [
+      64,
+      "C",
+      "closed"
+    ],
+    [
+      64,
+      "C",
+      "open"
+    ],
+    [
+      64,
+      "D",
+      "closed"
+    ],
+    [
+      64,
+      "D",
+      "open"
+    ],
+    [
+      16,
+      "reset",
+      "closed"
+    ],
+    [
+      16,
+      "reset",
+      "open"
+    ],
+    [
+      64,
+      "echo",
+      "closed"
+    ]
+  ],
+  "fit_n": 1024,
+  "validation_n": 2048,
+  "nested_n": 1024,
+  "targets": {
+    "lag1": [
+      22,
+      21
+    ],
+    "lag2": [
+      21,
+      22
+    ],
+    "lag4": [
+      19,
+      20
+    ],
+    "lag8": [
+      15,
+      16
+    ],
+    "xor": [
+      19,
+      20
+    ]
+  },
+  "quantum_core": {
+    "g": 0.5,
+    "feedback": 0.75,
+    "penalty": 0.01,
+    "persistent_qubits": 1
+  },
+  "competence": {
+    "increment_pp": 2,
+    "draws_over_empirical": 5,
+    "both_correct_min": "3/10",
+    "flip_excess_pp": 5,
+    "blocks_at_mean_accuracy": "19/20"
+  },
+  "batch": 32,
+  "cap_seconds": 7200,
+  "python": "3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "execution": "Apple M2 CPU, one process",
+  "threads_requested": 1,
+  "dependencies": {
+    "setuptools": "84.2.1",
+    "pip": "25.2",
+    "networkx": "3.7",
+    "filelock": "4.3.1",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "scipy": "1.16.3",
+    "fsspec": "2026.9.0",
+    "Jinja2": "3.1.6",
+    "torch": "2.9.1",
+    "h5py": "3.15.1",
+    "typing_extensions": "4.16.0",
+    "MarkupSafe": "3.0.4"
+  },
+  "sha256": {
+    "reports/PHASE_02B_DESIGN.md": "6885bef025563cb2b0bce1a7bb926e43aa502a77ee388ca779f18eb1e8c77f33",
+    "reports/PHASE_02_PROPOSED_SETTINGS.json": "648e4c5b0b97f0e4e6622aff888667100b0fbded7ef604aab534797ef2a6c355",
+    "requirements.txt": "d8a77d35037547fc80a444a367b1933f4adf4be8d0342a2e17b45bac4f45c6eb",
+    "sqsn/development.py": "6862ac75e85c2d95eac4e27014bc2dc79599816599a4ed81becdb920e3e1391b",
+    "sqsn/development_audit.py": "427d795d6b617df94f1a6cc37071f8a77a768ad230ba81c27a905aa0d6f2a806",
+    "sqsn/development_results.py": "1c43c0996b29d6ae50dfaee9fb5f1ab99e52cd5878ccb36dce3bfda752b48c6f",
+    "sqsn/diagnostics.py": "8adc8830084ff41a04df34474a759263be966f56d1f2884e3a37f4206b846d7f",
+    "sqsn/forecast.py": "d87ba8a0db6bd414be98a2ccb139de8a32ec4469a9e0270ccc52a9b7dd913567",
+    "sqsn/mechanistic.py": "66f9a96efe0998a474e2b0603dcc55316a71b0081ad4997673d0d2847a259796",
+    "sqsn/pairing.py": "e89e3979716e4997f49d9a02f5fbafc46faab2becb935e493cf7ff7e0d53eab3",
+    "sqsn/pilot.py": "a60da0a86dcb0c44f5a823cd6f8980528116b3fca0ebc12d0b2a5ed5bc0aa74e",
+    "sqsn/pilot_checks.py": "79ba585dfe3184418046cae918e35ecb1726716b29d2c33872b76844697ca8dd",
+    "sqsn/readout.py": "a8614553f8218f0d8a7f4934a775f9e54988537e1a6e46c41925d4be414ac706",
+    "sqsn/reference.py": "d05a213530e570e5f31abfcdb4307f7619340b15fd373ac523cef4add189fe69",
+    "sqsn/rehearsal.py": "377a8d183d9bd6ccd02f2b8d4be39492e3112576e0fc6489c6b67d9496f05c15",
+    "sqsn/reservoir.py": "02a1c8c8b55bb429f21fbcd2d540c141a2a5e9c125677ce1ce3c57a503a74d99",
+    "sqsn/shd.py": "800630640f3837333998dc7328ff332482a9dc7f49a03f74437a655a6a7dc3ab",
+    "sqsn/shd_rehearsal.py": "06025bbf59090e9ea3ec21d031c9586981b72b1baed83ef0eb9c4f2a0d50524b",
+    "sqsn/supervised.py": "fddcdffaccd1296ad14c331d19060a25c3a93512f12c336d2cdf076d0fc532d5",
+    "sqsn/tasks.py": "45ac7dc57169051f00ed308405ee2ea465f7a2d285182c6e8b975d94729f848e",
+    "tests/test_controls.py": "d35b46023642f3e497ccf0546c42e841768f929d0234666e1e1fef7047819110",
+    "tests/test_development.py": "acbb8a335272e41fcbb55f26d00090395136fcdfca31c5d6e83094eca16630b1",
+    "tests/test_forecast.py": "11cb4e728856c9d1841c7013086d151863c922a5e607fdddd98af0cdb962f675",
+    "tests/test_instrument.py": "d95093d4cc4ff3e44a304a428ceb2737417bd0061e29ce11b2ddef021ca0d98b",
+    "tests/test_mechanistic.py": "2c3915e7ccc8a34a640fb4a70d243ecfc829bbade662dc76eab4ce6f6ffc1f99",
+    "tests/test_rehearsal.py": "b82410dc4820048d8fbe41a843441cfa4beee7edff6a6fcbcaad5619f633e233",
+    "tests/test_supervised.py": "1e9d79da69c564f402b2b43809f9aa819f6a742ffed08fc69dc5c2b2ea3758c8"
+  }
+}

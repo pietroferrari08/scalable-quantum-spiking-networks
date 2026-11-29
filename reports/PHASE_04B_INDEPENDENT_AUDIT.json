@@ -1,0 +1,41 @@
+{
+  "archive_roundtrips": 544,
+  "child_cpu_s": 7.744072999999999,
+  "count_rows": 483840,
+  "counts_sha256": "f8757bfc3f22ff40059348755866dd776a632883d8014a0302f0409527004378",
+  "derived_artifacts_sha256": {
+    "PHASE_04B_DIAGNOSTICS.json": "0a2751109ee04520847db0fbab77bcdc9ba3a091727599a97990094fc370dedc",
+    "figures/phase-04b-temporal.svg": "bf03d8ca8724bb900e88b5b1d189b18826da48cffce8df22f969d6ff437207dc"
+  },
+  "elapsed_s": 8.673509208951145,
+  "end_utc": "2026-11-28T08:45:22.344879+00:00",
+  "interruption_recovery": [
+    {
+      "closure_sha256": "315d417e93b07bb6285b46ff375b84852b9b30b141cbd1ee5cf0e16b668dbcf5",
+      "interrupted_attempt": "cells/R16/16-D-closed/attempt-001",
+      "prior_elapsed_s": 901.49233525,
+      "reason": "RuntimeError: InterruptedError: clock jumped or supervisor heartbeat went stale",
+      "reused_checkpoints": 512
+    }
+  ],
+  "lag1": {
+    "C": {
+      "guard": false,
+      "strict_wins": 16
+    },
+    "D": {
+      "guard": false,
+      "strict_wins": 16
+    }
+  },
+  "notes": "Independent count arithmetic and evidence reader. Extra diagnostics and presentation sourced from completed archives.",
+  "peak_child_rss_bytes": 307134464,
+  "primary_component_vectors": 45,
+  "primary_pair_count": 16,
+  "start_utc": "2026-11-28T08:45:13.671360+00:00",
+  "verified_watchdog_cases": 544,
+  "worker_exit_statuses": {
+    "-15": 1,
+    "0": 544
+  }
+}

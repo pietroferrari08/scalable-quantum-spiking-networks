@@ -1,0 +1,61 @@
+Phase 05 fresh candidate checkout ad009beafe24b43a2a7b19d71f02f425a579a90d
+CPython 3.13.7 with the pinned dependencies on arm64 macOS
+
+python -m unittest discover -s tests -v
+
+test_14_strict_wins_and_ceiling_are_separate (test_confirmatory.ConfirmatoryTests.test_14_strict_wins_and_ceiling_are_separate) ... ok
+test_absent_release_reads_no_protected_metadata (test_confirmatory.ConfirmatoryTests.test_absent_release_reads_no_protected_metadata) ... ok
+test_complete_declared_rosters (test_confirmatory.ConfirmatoryTests.test_complete_declared_rosters) ... ok
+test_release_is_bound_to_candidate_and_has_no_data_side_effect (test_confirmatory.ConfirmatoryTests.test_release_is_bound_to_candidate_and_has_no_data_side_effect) ... ok
+test_adaptive_and_continuous_controls (test_controls.ControlTests.test_adaptive_and_continuous_controls) ... ok
+test_count_preserving_counterfactual_and_bayes_accuracy (test_controls.ControlTests.test_count_preserving_counterfactual_and_bayes_accuracy) ... ok
+test_delayed_xor_lags_and_oracle (test_controls.ControlTests.test_delayed_xor_lags_and_oracle) ... ok
+test_lif_charge_reset_and_delayed_edge (test_controls.ControlTests.test_lif_charge_reset_and_delayed_edge) ... ok
+test_qlif_circuit_and_scalar (test_controls.ControlTests.test_qlif_circuit_and_scalar) ... ok
+test_ridge_ties_constants_and_no_refitting (test_controls.ControlTests.test_ridge_ties_constants_and_no_refitting) ... ok
+test_shd_bins_and_timing_control (test_controls.ControlTests.test_shd_bins_and_timing_control) ... ok
+test_trace_local_and_network_diagnostics (test_controls.ControlTests.test_trace_local_and_network_diagnostics) ... ok
+test_equal_blocks_and_paired_selection_completeness (test_development.DevelopmentTests.test_equal_blocks_and_paired_selection_completeness) ... ok
+test_recurrent_initializer_scale_only_changes_feedback (test_development.DevelopmentTests.test_recurrent_initializer_scale_only_changes_feedback) ... ok
+test_shd_grid_changes_occupancy_and_preserves_time_order_control_totals (test_development.DevelopmentTests.test_shd_grid_changes_occupancy_and_preserves_time_order_control_totals) ... ok
+test_synthetic_alternates_preserve_declared_timing_and_control_labels (test_development.DevelopmentTests.test_synthetic_alternates_preserve_declared_timing_and_control_labels) ... ok
+test_safety_margin_and_capacity_failure (test_forecast.ForecastTests.test_safety_margin_and_capacity_failure) ... ok
+test_sustained_record_and_complete_workload_required (test_forecast.ForecastTests.test_sustained_record_and_complete_workload_required) ... ok
+test_completeness_and_conditional_branches (test_instrument.InstrumentTests.test_completeness_and_conditional_branches) ... ok
+test_four_bin_paths_width_1_2_with_endogenous_feedback (test_instrument.InstrumentTests.test_four_bin_paths_width_1_2_with_endogenous_feedback) ... ok
+test_one_step_fork_pauli_and_boundary (test_instrument.InstrumentTests.test_one_step_fork_pauli_and_boundary) ... ok
+test_optimized_shared_draws_and_batch_boundaries (test_instrument.InstrumentTests.test_optimized_shared_draws_and_batch_boundaries) ... ok
+test_two_bin_fixture_rejects_missing_normalization_and_identity_D (test_instrument.InstrumentTests.test_two_bin_fixture_rejects_missing_normalization_and_identity_D) ... ok
+test_two_bin_joint_law_from_reset_through_runner (test_instrument.InstrumentTests.test_two_bin_joint_law_from_reset_through_runner) ... ok
+test_zero_branch_no_memory_and_second_memory_ordering (test_instrument.InstrumentTests.test_zero_branch_no_memory_and_second_memory_ordering) ... ok
+test_balanced_nested_and_packed_labels (test_mechanistic.MechanisticTests.test_balanced_nested_and_packed_labels) ... ok
+test_lag_and_same_donor_fixture (test_mechanistic.MechanisticTests.test_lag_and_same_donor_fixture) ... ok
+test_terminal_paths_and_basis_coordinates (test_mechanistic.MechanisticTests.test_terminal_paths_and_basis_coordinates) ... ok
+test_custody_mismatch_denies_access_to_registry (test_phase04b.ProductionBoundaryTests.test_custody_mismatch_denies_access_to_registry) ... ok
+test_injected_split_preserves_mock_pipeline (test_phase04b.ProductionBoundaryTests.test_injected_split_preserves_mock_pipeline) ... ok
+test_missing_authorization_stops_before_any_split (test_phase04b.ProductionBoundaryTests.test_missing_authorization_stops_before_any_split) ... ok
+test_prospective_registration_separates_graphs_and_coins (test_phase04b.ProductionBoundaryTests.test_prospective_registration_separates_graphs_and_coins) ... ok
+test_complete_mock_and_reordered_keys (test_rehearsal.RehearsalTests.test_complete_mock_and_reordered_keys) ... ok
+test_degenerate_roster_and_strict_containment (test_rehearsal.RehearsalTests.test_degenerate_roster_and_strict_containment) ... ok
+test_invalid_missing_or_duplicate_cell_suppresses_entire_interval (test_rehearsal.RehearsalTests.test_invalid_missing_or_duplicate_cell_suppresses_entire_interval) ... ok
+test_label_changes_follow_frozen_prediction_and_no_test_data (test_rehearsal.RehearsalTests.test_label_changes_follow_frozen_prediction_and_no_test_data) ... ok
+test_mock_shd_has_shared_utterance_and_eight_complete_model_pairs (test_rehearsal.RehearsalTests.test_mock_shd_has_shared_utterance_and_eight_complete_model_pairs) ... ok
+test_graph_sparse_orientation_and_independent_branch_boundary (test_scaling.ScalingTests.test_graph_sparse_orientation_and_independent_branch_boundary) ... ok
+test_nested_history_and_bernoulli_variance_fixture (test_scaling.ScalingTests.test_nested_history_and_bernoulli_variance_fixture) ... ok
+test_normal_paths_and_classical_terminal_sampling (test_scaling.ScalingTests.test_normal_paths_and_classical_terminal_sampling) ... ok
+test_primal_and_dual_agree_with_separate_reference_heads (test_scaling.ScalingTests.test_primal_and_dual_agree_with_separate_reference_heads) ... ok
+test_clock_mismatch_and_missing_heartbeat_stop_the_series (test_scaling_extension.ExtensionTests.test_clock_mismatch_and_missing_heartbeat_stop_the_series) ... ok
+test_compatible_stage_recovers_and_corrupted_stage_is_rejected (test_scaling_extension.ExtensionTests.test_compatible_stage_recovers_and_corrupted_stage_is_rejected) ... ok
+test_covariance_rank_and_participation_ratio (test_scaling_extension.ExtensionTests.test_covariance_rank_and_participation_ratio) ... ok
+test_failed_writer_or_orphan_does_not_claim_completion (test_scaling_extension.ExtensionTests.test_failed_writer_or_orphan_does_not_claim_completion) ... ok
+test_replay_sharing_checks_actual_bits_and_ordered_episode_ids (test_scaling_extension.ExtensionTests.test_replay_sharing_checks_actual_bits_and_ordered_episode_ids) ... ok
+test_bptt_reference_equivalence_and_parameter_count (test_supervised.SupervisedTests.test_bptt_reference_equivalence_and_parameter_count) ... ok
+test_supervised_small_train_fit_and_reproducibility (test_supervised.SupervisedTests.test_supervised_small_train_fit_and_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 4.345s
+
+OK
+real 7.21
+user 5.17
+sys 0.59

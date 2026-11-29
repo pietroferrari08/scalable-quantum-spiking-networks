@@ -1,0 +1,60 @@
+\section*{Supplementary Material}
+\addcontentsline{toc}{section}{Supplementary Material}
+
+\section{Explicit branch matrices and checks}\label{sec:supp-instrument}
+Write $a=\cos(\pi u/2)$, $b=\sin(\pi u/2)$, $c=\cos\gamma$, $d=\sin\gamma$ and $\zeta=e^{-i\gamma}$. In the ancilla-first basis the input after the local rotations is $(a\ket{0}-ib\ket{1})\otimes R_y(\beta)\psi$. Partial SWAP mixes the two middle basis states and multiplies each equal-bit basis state by $\zeta$. Collecting the coefficients of the two ancilla outcomes gives
+\begin{align*}
+ K_0&=\begin{pmatrix}\zeta a&0\\-db&ca\end{pmatrix}R_y(\beta),\\
+ K_1&=\begin{pmatrix}-icb&-ida\\0&-i\zeta b\end{pmatrix}R_y(\beta).
+\end{align*}
+These matrices describe the scalar one-memory path. They also show that the D kernel retains the effect of within-bin rotations and partial-SWAP interference through the squared magnitudes of the matrix entries. At fixed drive, $p_1=\tr(E_1\rho)$ with $E_1=K_1^\dagger K_1$. Writing $\rho=(I+\sum_k v_k\sigma_k)/2$ makes this an affine projection of the Bloch coordinates $v_k$. A fitted probability diagnostic can therefore miss a state direction even before Bernoulli sampling. In the actual network the drive varies with current input and feedback, so this fixed-drive identity does not attribute a measured cross-episode accuracy difference to a single direction.
+
+The code checks the conditional branches against separate small-state fixtures. For an illustrative calculation at $h=0$, $\beta=0$, $\gamma=\pi/4$ and incoming memory $\ket 0$, the outcome 1 mass is $1/4$. The other branch has mass $3/4$ and normalized populations $(2/3,1/3)$. Applying D removes that branch's off-diagonal term. This example is a hand calculation outside the sampled $\beta$ law and introduces no new experimental condition.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/confirmation-population.pdf}
+\caption{Independent population diagnostics under natural closed-loop scaling. The left panel describes within-input spike covariance through its participation ratio, using 64 input backgrounds with eight repeats. The right panel describes effective degrees of freedom of the fitted readout, excluding its intercept. Deterministic zero within-input variance leaves participation ratio undefined. These diagnostics characterize different covariance and modeling objects. Neither is a measure of task mutual information.}
+\label{fig:population}
+\end{figure*}
+
+\section{Eligible replays and guard inputs}\label{sec:supp-replay}
+The target and placebo positions (zero-indexed) are $(22,21),(21,22),(19,20),(15,16)$ for lags 1, 2, 4, 8, and $(19,20)$ for 4/8 XOR. An eligible episode has equal bits at the target and placebo positions and at least one opposite donor in bins 0--7. Use the first such donor in both replays. Neither the last observed symbol nor total count changes. Lag 4 and XOR have distinct labels and can share computed replay input histories when their addressed input hashes coincide. Lag 1 and lag 2 can use the same input histories with target and placebo roles exchanged. Labels and eligible denominators remain task-specific.
+
+For the registered lag-1 guard the count-rule baseline was 58.00\% empirically and 58.0590\% analytically. The match applied the same thresholds to both C and D. Both arms won on 16/16 draws. The eligible paired count ranged from 487 to 537 per draw. The numeric ceiling rule was $\ge95\%$ mean probability accuracy. The two observed values 99.84\% and 99.97\% both triggered it. Headroom is a gate for usefulness, while the primary estimate continues to use all ordinary score examples and four lags.
+
+\input{supplementary/draw-table}
+\begin{table}[t]
+\centering\small
+\caption{Signed confirmatory pairs in percentage points from the archived primary vectors, rounded for display. Each row is one graph/input/randomness draw. $\Delta=d_s-d_p$.}
+\label{tab:draws}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Draw & $d_s$ & $d_p$ & $\Delta$ \\\midrule
+\pairedrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Population diagnostics and secondary checks}\label{sec:supp-diagnostics}
+Consider one fixed pre-bin history with conditional terminal probabilities $p_i$ on the observed modules. Write an affine classification margin in raw features as $b+w^\top s$. Conditional on the full history and drive, the module coins are independent in the model, giving
+\[
+ \operatorname{Var}(w^\top s\mid \text{history})
+   = V := \sum_i w_i^2p_i(1-p_i).
+\]
+The complete $K$-draw resampling check holds the same states and fitted weights and re-randomizes every terminal bit in the average. Its predicted margin variance is $V/K$. If the actual bit is held fixed and $K-1$ draws are added to it, the predicted variance is $(K-1)V/K^2$. This equals zero at $K=1$ because the sole first bit is then fixed. The readout comparisons at different $K$ can also refit weights, so their accuracy changes have a different interpretation. The measurements at fixed $K$ remain those reported in the archived diagnostics.
+
+The within-input population covariance uses eight addressed histories per background for 64 input sequences, centered within background. Its full centered sample rank is at most $\min(M,448)$. Background-block and shuffle variants address sensitivity to finite repeats and cross-unit history alignment. The participation ratio $(\tr \Sigma)^2/\tr(\Sigma^2)$ gives a dispersion summary on the nonzero-variance covariance matrices. It differs from the rank of the fitted design and from effective ridge degrees of freedom. With active and standardized feature matrix $X$ and nonnegative Gram eigenvalues $\eta_k$, effective degrees of freedom for the regularized feature slope are $\sum_k\eta_k/(\eta_k+n_{\mathrm{fit}}\lambda)$. The intercept is separate. At full width C and D spike design rank was 128 with effective degrees of freedom about 126.5. Absolute within-input correlations can be upward biased by finite repeats. Variance oriented along the fitted margin can matter even when signed mean correlation is nearly zero.
+
+The terminal external-drive probe reads exactly the same incoming conditional memory with the last recurrent drive removed. Opening the recurrent loop instead changes every prior drive and conditional history. In the independent width-128 C arm the lag-4 $p$ score gained 4.78 pp under the terminal-only removal and 17.08 pp when recurrence was removed throughout. These are descriptive intervention contrasts. The registered source retains all arm and width levels, common-penalty comparisons, shared and projected heads, fit-prefix results, rank data, state probes, baseline predictions and the joint replay counts. The post hoc replay-eligible ordinary-score result is reported separately in the final scientific review.
+
+\section{Provenance and reproducibility map}\label{sec:supp-provenance}
+The manuscript uses the verified candidate \code{1.0.0-rc.1}. That snapshot identifies the prospective production freeze at \path{49f7c57efa6dbd4604f9933f5b87d4a8181b37f5} and documents the original source hashes. The candidate's count-only route checked 483,840 keyed records. Its full archive route rechecked all 544 confirmatory cells and 204 development cells and regenerated the report calculations. It reconciled 467,189,688 confirmation decisions, 1,341,440 fitted-witness decisions and 76,538,080 decisions on the development parent checks. The automated build ran 48 tests. These are previously recorded verification results, presented to specify the evidence behind the manuscript.
+
+The main source records in the candidate's \code{reports/} directory are:
+\begin{itemize}
+\item \path{PHASE_04B_FROZEN_PROTOCOL.md} and \path{PHASE_04B_REGISTRY.json} for the locked estimands, gates and independent roster.
+\item \path{PHASE_04B_STATISTICS.json} for independent paired vectors, delay/arm contrasts and development context. \path{PHASE_04B_DIAGNOSTICS.json} holds the advanced diagnostics and \path{PHASE_04B_COUNTS.csv.gz} the keyed count export.
+\item \path{PHASE_02_REVIEW.md}, \path{PHASE_02B_REVIEW.md}, and \path{PHASE_03B_RESULTS.json} for the failed original endpoint, targeted accessibility probes and mechanistic development comparisons.
+\item \path{FINAL_SCIENTIFIC_REVIEW.md} for result interpretation, the post hoc restricted subset and required attribution, rights and privacy checks.
+\end{itemize}
+
+For Fig.~\ref{fig:architecture}, the new vector schematic follows the frozen simulator source and Eqs.~\eqref{eq:drive}--\eqref{eq:update}. Figs.~\ref{fig:development}, \ref{fig:primary}, \ref{fig:temporal}, \ref{fig:controls} and \ref{fig:population} reuse the candidate's corresponding development memory, registered summary, temporal, scaling and population SVGs as embedded vector PDFs. The supplementary checksum file identifies these immutable figure inputs and the source of Table~\ref{tab:draws}. The converted PDFs preserve the plotted data coordinates. Typography, contrast and display labels were refined for the manuscript. Destination font rendering and PDF metadata can depend on the SVG conversion toolchain. Readers can compile this manuscript from the included artwork without converting or running any simulations.

@@ -1,0 +1,14 @@
+[
+  {
+    "bytes": 948930560,
+    "files": 1102,
+    "name": "sqsn-1.0.0-rc.1-confirmation.tar",
+    "sha256": "7920f1292af10e8b277394ee354be4407efc92a9109fd84ce98512f227cc71b0"
+  },
+  {
+    "bytes": 381143040,
+    "files": 418,
+    "name": "sqsn-1.0.0-rc.1-development.tar",
+    "sha256": "52ee8bffbfa732ee69c60841c737762998da823ab01a5c8d8f6dbdaad90b0859"
+  }
+]

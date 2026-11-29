@@ -1,0 +1,67 @@
+{
+  "interruption": "Codex usage limit. Both experiment processes had reached complete records by the inspection.",
+  "workstation_inspection_utc": "2026-11-26T13:21:21Z",
+  "base_commit": "c90c2e5",
+  "remaining_development_runs": 0,
+  "verified_completed_runs_repeated": 0,
+  "running_development_processes": 0,
+  "checkpoint_note": "Checkpoint epoch metrics are present; no model-weight checkpoint recovery was needed.",
+  "shd_training_h5_sha256": "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1",
+  "shd_speaker_validation_counts": {
+    "1": 903,
+    "7": 770
+  },
+  "expected_rosters_verified": true,
+  "files": {
+    ".phase02/search.jsonl": {
+      "sha256": "d3f93cfdd6425df764c11feed1f8460c23286d2c28040706150ed71d2b9692b4",
+      "bytes": 3415911
+    },
+    ".phase02/audit.jsonl": {
+      "sha256": "78c9bb5f689b72779c90a4faddf1d0b282ec0c8c910517a2a77001890cccdd84",
+      "bytes": 1509374
+    },
+    ".phase02/search.selected.json": {
+      "sha256": "da2a9256f39bca6185ac8150172bb4d2ca3857f4f7645d8e83263f42d3d566ee",
+      "bytes": 12589
+    },
+    ".phase02/test-run.txt": {
+      "sha256": "690d5f87380073c302a067772f96b4344c2c1b85804b65c081362ec3f4f41f65",
+      "bytes": 3975
+    },
+    ".phase02/test-recovery.txt": {
+      "sha256": "d7a04442dc934fbfc1b41fc78e240c19ca2498681abdd4f96ff2f50015b020e0",
+      "bytes": 3975
+    },
+    "reports/PHASE_02_DESIGN.md": {
+      "sha256": "8f47e1a5b5a7d494d611048382256907b5b7678b9f82b1ab7e7b447bed3edf6b",
+      "bytes": 8460
+    }
+  },
+  "search_record_counts": {
+    "data": 1,
+    "attempt": 928,
+    "candidate": 3600,
+    "timing": 928,
+    "epoch": 576,
+    "snn_candidate": 96,
+    "static": 32,
+    "complete": 1
+  },
+  "audit_record_counts": {
+    "oracle": 6,
+    "attempt": 529,
+    "xor_audit": 336,
+    "xor_probe": 336,
+    "long_fit": 252,
+    "equal_time": 126,
+    "precision": 24,
+    "timing": 529,
+    "inherited": 60,
+    "paired_trace": 24,
+    "shd_window": 8,
+    "shd_audit": 180,
+    "audit_epoch": 702,
+    "complete": 1
+  }
+}

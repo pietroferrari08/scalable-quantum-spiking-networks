@@ -1,0 +1,284 @@
+date_utc,stage,actor,metric,value,unit,provenance
+2026-11-25,intake,human,initial_commissions,1,message,visible user instruction
+2026-11-25,intake,agent,first_clock,18:42:26,UTC,host date
+2026-11-25,intake,agent,model_tokens,NA,tokens,unavailable
+2026-11-25,intake,agent,billed_cost,NA,currency,unavailable
+2026-11-25,method_review,agent,sibling_projects_inspected,1,project,read-only design and review documents
+2026-11-25,feasibility,agent,physical_memory_reported,8,GB,System Profiler
+2026-11-25,feasibility,agent,available_disk_at_intake,42,GiB,df rounded
+2026-11-25,feasibility,agent,successful_probe_elapsed,0.199142708,s,exec_command elapsed includes interpreter startup
+2026-11-25,feasibility,agent,probe_peak_rss,32522240,bytes,Darwin getrusage successful probe
+2026-11-25,feasibility,agent,matrix_side2_median,0.002926,s,100 products of batches of 1024 complex128 matrices
+2026-11-25,feasibility,agent,matrix_side4_median,0.004322,s,100 products of batches of 1024 complex128 matrices
+2026-11-25,feasibility,agent,matrix_side8_median,0.013994,s,100 products of batches of 1024 complex128 matrices
+2026-11-25,review,agent,independent_agent_reviews,0,reviews,internal document checks by authoring agent only
+2026-11-25,review,human,scientific_signoffs,0,approvals,pending
+2026-11-25,scope,agent,scientific_experiments,0,runs,phase boundary and action log
+2026-11-25,scope,agent,external_publications,0,items,local-only delivery
+2026-11-25,scope,human,additional_scientific_interventions,0,messages,visible scientific instructions after commission
+2026-11-25,scope,human,human_labor_time,NA,s,unmeasured
+2026-11-25,scope,agent,energy,NA,J,unmeasured
+2026-11-25,independent_review,human,review_commissions,1,message,user commissioned independent review of 10553a1
+2026-11-25,independent_review,agent,completed_reviews,1,review,reports/PHASE_00_REVIEW.md
+2026-11-25,independent_review,agent,elapsed_to_document_check,278,s,UTC clocks from 18:59:32 through 19:04:10; excludes Git delivery
+2026-11-25,independent_review,agent,scientific_experiments,0,runs,document review and analytical arithmetic only
+2026-11-25,independent_review,human,phase_releases,0,approvals,review-only authorization
+2026-11-25,independent_review,agent,energy,NA,J,unmeasured
+2026-11-25,independent_review,agent,billed_cost,NA,currency,unavailable
+2026-11-26,phase01_intake,human,phase_releases,1,approval,supervisor message releasing Phase 01 from 8f2b525
+2026-11-26,phase01_intake,agent,first_clock,06:11:01,UTC,host date command
+2026-11-26,phase01_intake,agent,disk_free,48,GiB,df rounded at intake
+2026-11-26,phase01,agent,validation_tests_passed,24,tests,PHASE_01_TESTS.txt
+2026-11-26,phase01,agent,mock_synthetic_paired_cells,64,cells,PHASE_01_MOCK_SUMMARY.json
+2026-11-26,phase01,agent,mock_shd_paired_cells,16,cells,PHASE_01_MOCK_SUMMARY.json
+2026-11-26,phase01,agent,shd_fit_examples,6483,utterances,PHASE_01_SHD_MANIFEST.json
+2026-11-26,phase01,agent,shd_validation_examples,1673,utterances,PHASE_01_SHD_MANIFEST.json
+2026-11-26,phase01,agent,sustained_workload_duration,605.732650,s,Darwin monotonic wall clock
+2026-11-26,phase01,agent,sustained_completed_cycles,41,cycles,PHASE_01_PILOT.jsonl.gz
+2026-11-26,phase01,agent,peak_rss,411303936,bytes,Darwin getrusage; one process and no data workers
+2026-11-26,phase01,agent,snn_upper_epoch_s,1.368068,s,maximum complete fit epoch across pilot paths
+2026-11-26,phase01,agent,snn_upper_validation_s,1.397669,s,maximum complete validation pass across pilot paths
+2026-11-26,phase01,agent,forecast_full_envelope,69103.543597,s,conditional 2x forecast plus replay and contingency reserves
+2026-11-26,phase01,agent,local_disk_footprint,1083117568,bytes,du allocated size including Python environment and official training archive
+2026-11-26,phase01,agent,disk_free_after_pilot,50790400000,bytes,df filesystem free blocks
+2026-11-26,phase01,agent,final_cohort_accesses,0,accesses,training archive only; synthetic development and mock namespaces
+2026-11-26,phase01,agent,energy,NA,J,no energy instrumentation
+2026-11-26,phase01,agent,billed_cost,NA,currency,billing telemetry unavailable; no paid compute
+2026-11-26,phase01,agent,human_labor_time,NA,s,unmeasured
+2026-11-26,phase01,agent,phase01_elapsed_upper_bound,1050,s,phase elapsed allowance through measurement includes noncompute intervals
+2026-11-26,phase01,agent,validation_attempts,3,suites,initial dtype fixture carried prior gradients and both complete reruns passed
+2026-11-26,phase01,agent,external_publications,0,items,local-only authorization
+2026-11-26,phase01,agent,model_tokens,NA,tokens,unavailable
+2026-11-26,phase02_intake,human,phase_releases,1,approval,supervisor Phase 02 release from c90c2e5
+2026-11-26,phase02_intake,agent,first_clock,06:37:04,UTC,host date at intake
+2026-11-26,phase02,agent,successful_reservoir_candidates,3600,candidates,Phase 02 search ledger
+2026-11-26,phase02,agent,successful_snn_checkpoint_candidates,96,candidates,Phase 02 search ledger
+2026-11-26,phase02,agent,archived_reservoir_audits,336,cells,Phase 02 audit ledger
+2026-11-26,phase02,agent,archived_shd_audits,180,cells,Phase 02 audit ledger
+2026-11-26,phase02,agent,validation_tests_passed,28,tests,unittest full suite
+2026-11-26,phase02,agent,measured_search_s,817.7901697501075,s,search monotonic elapsed clock
+2026-11-26,phase02,agent,measured_audit_s,1477.6352259998675,s,audit monotonic elapsed clock
+2026-11-26,phase02,agent,peak_rss_bytes,1190969344,bytes,monotonic process peak RSS across search and audit
+2026-11-26,phase02,agent,resource_forecast,69262.36339649979,s,measured Phase 02 and conditional 2x final estimate plus reserves
+2026-11-26,phase02,agent,held_out_cohort_accesses,0,accesses,development namespaces and verified SHD training only
+2026-11-26,phase02,agent,external_publications,0,items,local commit and scope limit
+2026-11-26,phase02,agent,energy,NA,J,energy telemetry unavailable
+2026-11-26,phase02,agent,billable_usage,NA,currency,billing telemetry unavailable and no paid compute
+2026-11-26,phase02,agent,human_labor,NA,s,unmeasured
+2026-11-26,phase02_recovery,human,usage_limit_interruptions,1,interruptions,supervisor recovery message and completed local ledgers
+2026-11-26,phase02_recovery,agent,observed_interruption_time,NA,UTC,exact usage-limit time unavailable
+2026-11-26,phase02_recovery,agent,active_development_processes,0,processes,approved read-only process query
+2026-11-26,phase02_recovery,agent,verified_search_attempts,928,attempts,unique successful attempt and timing joins
+2026-11-26,phase02_recovery,agent,verified_audit_attempts,529,attempts,unique successful attempt and timing joins
+2026-11-26,phase02_recovery,agent,development_runs_repeated,0,runs,no unfinished roster after recovery verification
+2026-11-26,phase02_recovery,agent,validation_rerun_elapsed,4.628,s,unittest process report
+2026-11-26,phase02_recovery,agent,width256_probes,0,runs,no width 128 condition qualified under the prespecified gate
+2026-11-26,phase02_independent_review,human,review_commissions,1,message,visible user commission for review and local commit
+2026-11-26,phase02_independent_review,agent,first_recorded_review_clock,14:14:31,UTC,host date command after initial source inspection
+2026-11-26,phase02_independent_review,agent,verified_search_attempts,928,attempts,independently enumerated and reconciled ledger keys and timing closures
+2026-11-26,phase02_independent_review,agent,verified_audit_attempts,529,attempts,independently enumerated and reconciled ledger keys and timing closures
+2026-11-26,phase02_independent_review,agent,scientific_workloads,0,runs,read-only archive arithmetic and source inspection
+2026-11-26,phase02_independent_review,agent,held_out_cohort_accesses,0,accesses,only official SHD training-file hashes and recorded development evidence
+2026-11-26,phase02_independent_review,agent,external_publications,0,items,local review and outbound research queries only
+2026-11-26,phase02_independent_review,agent,independent_review_compute,NA,s,archive checks used short processes without aggregate host-job accounting
+2026-11-26,phase02_independent_review,agent,energy,NA,J,measurement unavailable
+2026-11-26,phase02_independent_review,agent,human_labor,NA,s,unmeasured
+2026-11-26,phase02_independent_review,agent,observed_review_wall_to_document_check,1081,s,elapsed since first host clock including reading and drafting
+2026-11-26,phase02b_intake,human,phase_releases,1,approval,supervisor limited Phase 02B release from b843c82
+2026-11-26,phase02b,agent,validation_tests_passed,31,tests,prelaunch unittest report
+2026-11-26,phase02b,agent,completed_diagnostic_cells,90,cells,validated exact ledger roster
+2026-11-26,phase02b,agent,diagnostic_wall_elapsed,175.337715,s,monotonic runner clock
+2026-11-26,phase02b,agent,diagnostic_cpu_elapsed,172.952705,s,process clock
+2026-11-26,phase02b,agent,diagnostic_peak_rss,107118592,bytes,Darwin one-process RSS
+2026-11-26,phase02b,agent,diagnostic_qa_allowance,60,s,separate planning allowance
+2026-11-26,phase02b,agent,future_candidate_head_cost_2x,0.786623,s,conditional observed-head upper bound with margin
+2026-11-26,phase02b,agent,total_conditional_resource_envelope,69499.487734,s,measured prior/current plus provisional forecast and reserves
+2026-11-26,phase02b,agent,disposable_pairing_cells,64,cells,synthetic mock with 16 complete pairs
+2026-11-26,phase02b,agent,disposable_roster_mutations_rejected,5,mutations,lag1 keyed rehearsal
+2026-11-26,phase02b,agent,mandatory_lag1_cells_passing,2,cells,of four based on direction-blind rules
+2026-11-26,phase02b,agent,held_out_cohort_accesses,0,accesses,development data and disposable fixtures only
+2026-11-26,phase02b,agent,external_publications,0,items,no release
+2026-11-26,phase02b,agent,energy,NA,J,no instrumentation
+2026-11-26,phase02b,agent,billing,NA,currency,billing telemetry unavailable
+2026-11-26,phase02b,human,human_labor,NA,s,unmeasured
+2026-11-26,phase02b,agent,postrun_validation_elapsed,5.106,s,full unittest report
+2026-11-26,phase02b,agent,malformed_diagnostic_ledgers_rejected,3,variants,postrun integrity checks
+2026-11-26,phase02b_independent_review,human,review_commissions,1,request,supervisor requested review of 183b857 and local commit
+2026-11-26,phase02b_independent_review,human,resumption_messages,1,message,supervisor reported prior usage-limit interruption
+2026-11-26,phase02b_independent_review,agent,reviewer_audit_process_elapsed,1.45,s,tool elapsed time for packed prediction audit only
+2026-11-26,phase02b_independent_review,agent,draw_level_score_records_checked,3450,records,archived fit original target and placebo decisions
+2026-11-26,phase02b_independent_review,agent,diagnostic_contrasts_checked,1195,contrasts,pure aggregation on independently reconstructed counts
+2026-11-26,phase02b_independent_review,agent,scientific_workloads,0,runs,archive and literature review only
+2026-11-26,phase02b_independent_review,agent,held_out_accesses,0,accesses,development ledgers only
+2026-11-26,phase02b_independent_review,agent,external_publications,0,items,local review only
+2026-11-26,phase02b_independent_review,human,new_experimental_releases,0,releases,review only
+2026-11-26,phase02b_independent_review,agent,total_compute_including_interruption,NA,s,aggregate process timing unavailable
+2026-11-26,phase02b_independent_review,agent,energy,NA,J,unmeasured
+2026-11-26,phase02b_independent_review,agent,billing,NA,currency,unavailable
+2026-11-26,phase02b_independent_review,human,labor,NA,s,unmeasured
+2026-11-27,phase03a_intake,human,phase_releases,1,approval,feasibility only from 3efe921
+2026-11-27,phase03a_intake,agent,stated_pilot_execution_ceiling,2700,s,supervisor Phase 03A release
+2026-11-27,phase03a,agent,completed_timing_cases,45,cases,recovered ledger verified witnesses
+2026-11-27,phase03a,agent,unclosed_timing_cases,1,cases,width 128 CSR D
+2026-11-27,phase03a,agent,validation_tests_passed,35,tests,preflight unittest report
+2026-11-27,phase03a,agent,completed_case_wall_sum,63.034810,s,sum of recorded complete natural and anchor timings
+2026-11-27,phase03a,agent,completed_case_cpu_sum,53.919383,s,sum of recorded complete natural and anchor timings
+2026-11-27,phase03a,agent,pilot_global_elapsed,NA,s,terminal stopwatch absent after interruption
+2026-11-27,phase03a,agent,last_write_minus_preflight_creation,2741,s,Darwin file timestamps
+2026-11-27,phase03a,agent,conservative_pilot_wall_charge,2880,s,rounded upper charge through recovery observation
+2026-11-27,phase03a,agent,observed_peak_rss,109625344,bytes,Darwin per-case one-process high water
+2026-11-27,phase03a,agent,largest_complete_dual_layout_width,64,units,complete matched natural timing paths
+2026-11-27,phase03a,agent,remaining_inherited_development,59329.236889,s,budget ledger with conservative pilot charge
+2026-11-27,phase03a,agent,held_out_cohort_accesses,0,accesses,fixture-only run
+2026-11-27,phase03a,agent,external_publications,0,items,no external release
+2026-11-27,phase03a,agent,energy,NA,J,no instrumentation
+2026-11-27,phase03a,agent,billing,NA,currency,telemetry unavailable
+2026-11-27,phase03a,human,human_labor,NA,s,unmeasured
+2026-11-27,phase03a_independent_review,human,review_commissions,1,message,review and local commit at 43e906a
+2026-11-27,phase03a_independent_review,agent,first_recorded_review_clock,08:01:37,UTC,host date after initial source inspection
+2026-11-27,phase03a_independent_review,human,reported_review_interruptions,1,message,usage limit while writing review
+2026-11-27,phase03a_independent_review,agent,witness_hashes_verified,45,files,archived SHA-256 and byte count against disposable files
+2026-11-27,phase03a_independent_review,agent,paired_witness_sets_compared,19,pairs,dense and CSR stored arrays
+2026-11-27,phase03a_independent_review,agent,new_scientific_experiments,0,runs,archive review only
+2026-11-27,phase03a_independent_review,agent,held_out_accesses,0,accesses,review sources and disposable witnesses only
+2026-11-27,phase03a_independent_review,agent,aggregate_review_cpu,NA,s,no cumulative process accounting across interrupted sessions
+2026-11-27,phase03a_independent_review,agent,energy,NA,J,no instrumentation
+2026-11-27,phase03a_independent_review,human,labor,NA,s,unmeasured
+2026-11-27,phase03a_extension,human,releases,1,message,accepted independent review and authorized separate targeted extension
+2026-11-27,phase03a_extension,human,inclusive_execution_cap,1800,s,external suspend-inclusive watchdog from preflight to closure
+2026-11-27,phase03a_extension,human,maximum_width,128,neurons,authorized extension only
+2026-11-27,phase03a_extension,agent,allocation_start,2026-11-27T12:35:41.342+00:00,UTC,durable supervisor start
+2026-11-27,phase03a_extension,agent,allocation_end,2026-11-27T12:48:13.897+00:00,UTC,durable supervisor end
+2026-11-27,phase03a_extension,agent,inclusive_elapsed,752.556,s,mach_continuous_time start through terminal event
+2026-11-27,phase03a_extension,agent,worker_cpu,625.195,s,completed worker process_time total excluding imports
+2026-11-27,phase03a_extension,agent,peak_tree_rss_conservative,257867776,bytes,worker lifetime maximum plus independently sampled supervisor maximum
+2026-11-27,phase03a_extension,agent,peak_new_allocated_storage,682700800,bytes,sampled allocation for the extension directory
+2026-11-27,phase03a_extension,agent,minimum_free_disk,45198024704,bytes,sampled same volume free
+2026-11-27,phase03a_extension,agent,previous_completed_verified,45,cases,old archived ledger and file digests
+2026-11-27,phase03a_extension,agent,checkpoint_stages_verified,72,stages,verified payload and sidecar SHA-256
+2026-11-27,phase03a_extension,agent,forced_stop_recovery,1,test,disposable kill exit -9 plus verified retry exit 0
+2026-11-27,phase03a_extension,agent,unplanned_interruptions,0,events,supervisor closed normally
+2026-11-27,phase03a_extension,agent,new_priority_measurement_cases,13,cases,five CSR plus six panels plus two open case completions
+2026-11-27,phase03a_extension,agent,sustained_cases,358,cases,same uninterrupted mixed series
+2026-11-27,phase03a_extension,agent,sustained_worker_active,602.315,s,sum of completed worker timings in mixed series
+2026-11-27,phase03a_extension,agent,sustained_supervisor_wall,720.040,s,suspend-inclusive wall at sustained ledger boundaries
+2026-11-27,phase03a_extension,agent,post_run_qa_wall,9.045,s,measured successful archive audit and test pass
+2026-11-27,phase03a_extension,agent,reconciliation_wall_upper_bound,129.213,s,suspend-inclusive from watchdog closure through full reconciliation including edits
+2026-11-27,phase03a_extension,agent,validation_suite_tests,40,tests,unittest discovery successful
+2026-11-27,phase03a_extension,agent,new_scientific_experiments,0,runs,independent dummy labels and development-safe mock fixture
+2026-11-27,phase03a_extension,agent,held_out_accesses,0,accesses,no held-out data loader
+2026-11-27,phase03a_extension,agent,energy,NA,J,no instrumentation
+2026-11-27,phase03a_extension,agent,human_labor,NA,s,unmeasured
+2026-11-27,phase03b,human,releases,1,message,accepted Phase 03A extension and authorized matched development
+2026-11-27,phase03b,agent,main_width_max,128,neurons,prespecified initial parent and natural core ceiling
+2026-11-27,phase03b,agent,planned_main_development_draws,6,draws,registered matched M01 to M06
+2026-11-27,phase03b,human,reported_usage_limit_interruptions,1,message,interruption occurred while the third draw was underway
+2026-11-27,phase03b,agent,verified_closed_at_recovery,177,cells,source result pointers and HDF5 archives matched their hashes
+2026-11-27,phase03b,agent,verified_orphan_at_recovery,1,cell,M06 width 16 closed echo recorded once with unavailable original OS status
+2026-11-27,phase03b,agent,initial_preflight_charge,138.952,s,continuous watchdog window closed at suspend discontinuity
+2026-11-27,phase03b,agent,programme_continuous_wall,940.141,s,original run-02 start through resource continuation end includes usage-limit gap
+2026-11-27,phase03b,agent,scientific_window_wall,764.233,s,original run-02 start through registered main science gate
+2026-11-27,phase03b,agent,dummy_fit_continuation_wall,118.502,s,resource continuation inside unchanged programme deadline
+2026-11-27,phase03b,agent,archive_test_figure_qa,63.161,s,measured post-run archive audit full suite and figure generation
+2026-11-27,phase03b,agent,combined_charge,1142.254,s,preflight plus production and QA
+2026-11-27,phase03b,agent,remaining_study_development,8448.533,s,under original study development allocation and reserves
+2026-11-27,phase03b,agent,completed_main_cells,204,cells,six draws multiplied by 34 prespecified configurations
+2026-11-27,phase03b,agent,completed_dummy_width_cells,16,cells,full eight-cell resource rosters at widths 256 and 512
+2026-11-27,phase03b,agent,verified_packed_decisions,293262872,decisions,independent recomputation from every packed science archive
+2026-11-27,phase03b,agent,verified_saved_model_predictions,387520,decisions,recomputed saved-head predictions on archived feature witnesses
+2026-11-27,phase03b,agent,hdf_archive_inventory_bytes,1559983438,bytes,204 scientific plus 16 wider dummy-label evidence archives
+2026-11-27,phase03b,agent,peak_tree_bound,810500096,bytes,largest measured worker lifetime RSS plus largest sampled supervisor RSS
+2026-11-27,phase03b,agent,peak_project_disk,3656290304,bytes,maximum watchdog project allocation sample
+2026-11-27,phase03b,agent,validation_tests_passed,40,tests,full unittest discovery suite
+2026-11-27,phase03b,agent,held_out_accesses,0,accesses,development and disposable synthetic generator only
+2026-11-27,phase03b,agent,energy,NA,J,no power instrumentation
+2026-11-27,phase03b,human,labor,NA,s,unmeasured
+2026-11-27,phase03b_review,human,review_commissions,1,message,independent review requested at 09ea327
+2026-11-27,phase03b_review,human,resume_requests,1,message,supervisor reported a usage-limit interruption and requested continuation
+2026-11-27,phase03b_review,agent,matched_scientific_cells,204,cells,six draws times 34 independent roster keys per draw
+2026-11-27,phase03b_review,agent,verified_packed_decisions,293262872,decisions,development exporter read existing local archives
+2026-11-27,phase03b_review,agent,verified_witness_decisions,4024320,decisions,independent margin and tie reconstruction for all 12576 nonbaseline records on 64 ordinary validation rows
+2026-11-27,phase03b_review,agent,paired_component_vectors_verified,210,vectors,keyed curve columns versus signed values and t and bootstrap intervals
+2026-11-27,phase03b_review,agent,archive_export_elapsed,24.275,s,measured temporary export
+2026-11-27,phase03b_review,agent,archive_export_cpu,23.824,s,exporter process resource record
+2026-11-27,phase03b_review,agent,archive_export_peak_rss,305283072,bytes,exporter process lifetime high-water
+2026-11-27,phase03b_review,agent,independent_decoder_audit_elapsed,6.894,s,read-only independent HDF5 verification
+2026-11-27,phase03b_review,agent,lossless_payload_check_elapsed,3.225,s,in-memory archived 512 covariance encoding and decoding only
+2026-11-27,phase03b_review,agent,verified_figures,5,figures,reconstructed SVG byte comparison and visual inspection
+2026-11-27,phase03b_review,agent,new_scientific_cells,0,cells,review used archived results
+2026-11-27,phase03b_review,agent,held_out_accesses,0,accesses,synthetic development and dummy benchmark archives only
+2026-11-27,phase03b_review,agent,energy,NA,J,no power instrumentation
+2026-11-27,phase03b_review,human,labor,NA,s,unmeasured
+2026-11-28,phase04a,agent,managed_rehearsal_wall,557.545,s,suspend-inclusive watchdog
+2026-11-28,phase04a,agent,postflight_wall,20.727,s,measured verification tests and candidate gate
+2026-11-28,phase04a,agent,initial_storage_probe_allowance,2.0,s,conservative allowance from bounded probe
+2026-11-28,phase04a,agent,interrupted_postflight_allowance,20.0,s,13.024 s audit plus 4.941 s first suite with startup buffer
+2026-11-28,phase04a,agent,development_charge,600.272,s,watchdog plus both postflight passes and initial probe
+2026-11-28,phase04a,agent,study_development_remaining,7848.261,s,unchanged phase allocation
+2026-11-28,phase04a,agent,disposable_cells,544,cells,16 mock draws by 34 registered cells
+2026-11-28,phase04a,agent,verified_packed_decisions,466020072,decisions,complete per-cell HDF5 audit
+2026-11-28,phase04a,agent,tests_passed,44,tests,whole suite
+2026-11-28,phase04a,agent,project_archive_forecast,5837815731,bytes,conditional archive-inclusive forecast
+2026-11-28,phase04a,agent,held_out_accesses,0,accesses,sole instantiated cohort disposable
+2026-11-28,phase04a,agent,energy,NA,J,no power instrumentation
+2026-11-28,phase04b,human,confirmatory_authorization,1,message,production protocol freeze and independent synthetic study authorized
+2026-11-28,phase04b,agent,readiness_archives_verified,544,cells,revalidated before modifying source or materializing independent data
+2026-11-28,phase04b,agent,watchdog_wall,1082.515,s,boot-bound and suspend-inclusive
+2026-11-28,phase04b,agent,postflight_wall,48.522,s,full archive audit and disposable unit tests
+2026-11-28,phase04b,agent,supplementary_audit_wall,8.674,s,independent reader and secondary exports
+2026-11-28,phase04b,agent,independent_allocation_charge,1139.710,s,watchdog and both postflight measurements
+2026-11-28,phase04b,agent,independent_allocation_remaining,20460.290,s,6-hour ceiling less charged time
+2026-11-28,phase04b,agent,study_development_preflight_allowance,60,s,conservative allowance for readiness rehash and all disposable smokes
+2026-11-28,phase04b,agent,study_development_remaining,7788.261,s,prior 7848.261 s less conservative preflight allowance
+2026-11-28,phase04b,agent,global_aggregate_including_reserves,20.874,h,prior rounded aggregate and both Phase 04B allocations
+2026-11-28,phase04b,agent,planned_storage_cap,6442450944,bytes,authorized cap
+2026-11-28,phase04b,agent,production_archive_inclusive_forecast,5904924595,bytes,rehearsal forecast plus production margin
+2026-11-28,phase04b,agent,peak_sampled_project_storage,5693554688,bytes,inherited retained bound plus sampled production-owned allocation
+2026-11-28,phase04b,agent,independent_packed_archives,903394250,bytes,sum of all 544 lossless archive lengths
+2026-11-28,phase04b,agent,minimum_sampled_free_disk,40102178816,bytes,watchdog filesystem telemetry
+2026-11-28,phase04b,agent,conservative_peak_tree_rss,425066496,bytes,max worker RSS plus max supervisor RSS
+2026-11-28,phase04b,agent,watchdog_interruptions,1,events,preserved heartbeat discontinuity and restart
+2026-11-28,phase04b,agent,verified_checkpoints_reused,512,cases,same boot and frozen cohort replay boundary
+2026-11-28,phase04b,agent,completed_draws,16,draws,audited protected roster
+2026-11-28,phase04b,agent,completed_scientific_cells,544,cells,16 by 34 exact keys
+2026-11-28,phase04b,agent,independent_synthetic_score_episodes,16384,episodes,counts unique scored episodes across draws
+2026-11-28,phase04b,agent,packed_decisions_reconciled,467189688,decisions,recomputed from HDF5
+2026-11-28,phase04b,agent,saved_model_predictions_checked,1341440,decisions,saved-model witness arithmetics
+2026-11-28,phase04b,agent,tests_passed,48,tests,full suite under the frozen runtime
+2026-11-28,phase04b,agent,prior_sealed_shd_accesses,0,accesses,authorization scoped to independent synthetic cohort
+2026-11-28,phase04b,agent,external_publications,0,releases,separate authorization precedes dissemination
+2026-11-28,phase04b,agent,energy,NA,J,no power instrumentation
+2026-11-28,phase04b,agent,human_labor,NA,s,unmeasured
+2026-11-28,phase04b_final_review,human,resume_requests,1,message,supervisor requested finalization from completed evidence checks after the usage interruption
+2026-11-28,phase04b_final_review,agent,archive_roundtrips,544,cells,read-only archive and checkpoint inventory
+2026-11-28,phase04b_final_review,agent,reconciled_packed_decisions,467189688,decisions,archived fit score and paired replay counts
+2026-11-28,phase04b_final_review,agent,primary_witness_heads_rescored,320,heads,all primary masks across 16 draws and two arms
+2026-11-28,phase04b_final_review,agent,hdf5_and_figure_audit_wall,57.274,s,temporary archive reader and figure reproduction measured by monotonic clock
+2026-11-28,phase04b_final_review,agent,hdf5_and_figure_audit_peak_rss,182419456,bytes,observed single review process
+2026-11-28,phase04b_final_review,agent,successful_descriptive_reexport_wall,6.945,s,successful temporary count and JSON comparison only
+2026-11-28,phase04b_final_review,agent,new_scientific_cells,0,cells,review used existing synthetic decisions only
+2026-11-28,phase04b_final_review,agent,external_publications,0,releases,local review commit only
+2026-11-28,phase04b_final_review,agent,total_review_compute,NA,s,no aggregate instrumentation over interrupted review
+2026-11-28,phase05,supervisor,local_release_preparation_authorized,1,message,accepted final scientific review and authorized packaging
+2026-11-28,phase05,agent,complete_confirmation_assets,544,cells,full clean checkout scientific archive verification
+2026-11-28,phase05,agent,complete_development_assets,204,cells,full clean checkout development archive verification
+2026-11-28,phase05,agent,confirmation_payload,948930560,bytes,complete confirmation tar transport
+2026-11-28,phase05,agent,development_payload,381143040,bytes,complete development tar transport
+2026-11-28,phase05,agent,count_only_elapsed,1.12,s,final clean candidate with site package loading disabled
+2026-11-28,phase05,agent,archive_audit_elapsed,60.28,s,final clean archive reconstruction using pinned packages
+2026-11-28,phase05,agent,first_archive_attempt_cpu,46.94,s,user plus system CPU before release-only comparison fix
+2026-11-28,phase05,agent,first_archive_attempt_elapsed,4852.34,s,host window included interruption
+2026-11-28,phase05,agent,tests_elapsed,7.21,s,final separate clean candidate check
+2026-11-28,phase05,agent,tests_passed,48,tests,clean candidate disposable unit fixtures
+2026-11-28,phase05,agent,new_scientific_cells,0,cells,packaging and verification of closed evidence only
+2026-11-28,phase05,agent,external_publications,0,releases,local candidate only
+2026-11-28,phase05,agent,energy,NA,J,no power instrumentation
+2026-11-28,phase05,supervisor,human_labor,NA,s,unmeasured
+2026-11-28,phase05b,agent,manuscript_pages,15,pages,inspected PDF
+2026-11-28,phase05b,agent,embedded_archived_figures,5,figures,archive-matched SVGs converted to vector PDFs
+2026-11-28,phase05b,agent,new_scientific_cells,0,cells,documentation and targeted validation only
+2026-11-28,phase05b,agent,external_publications,0,releases,held at human authorization gate
+2026-11-28,phase05b,agent,energy,NA,J,no power instrumentation
+2026-11-28,phase05b,supervisor,human_labor,NA,s,unmeasured
+2026-11-29,editorial_final,agent,refined_vector_figures,5,figures,presentation edits only
+2026-11-29,editorial_final,agent,new_scientific_cells,0,cells,editorial work and document checks only

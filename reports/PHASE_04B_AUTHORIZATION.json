@@ -1,0 +1,12 @@
+{
+  "authority": "human supervisor",
+  "candidate_sha256": "d8141de9ce063ec59e153a2354e0ecd9a36797058e326c6b901d928b75f8e8ea",
+  "decision": "authorize independent evaluation",
+  "freeze_sha256": "666f470b40299da38ff326245639c35e5c5dd048c6de0820f9b245d591801b17",
+  "frozen_source_revision": "49f7c57efa6dbd4604f9933f5b87d4a8181b37f5",
+  "independent_custodian": "Phase 04B synthetic input custodian",
+  "independent_registration_sha256": "1c4a24d28b51d0ade4020040a47726ca2077f27d023f4361f3dd63207a86ff26",
+  "issued_utc": "2026-11-28T08:26:07.550+00:00",
+  "recorded_by": "Codex from the explicit 28 November 2026 Phase 04B user release",
+  "scope": "unchanged 16-draw, 544-cell independent synthetic confirmation only"
+}

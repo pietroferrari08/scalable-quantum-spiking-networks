@@ -1,0 +1,13 @@
+{
+  "raw_sha256": "901aa008bf79c5cb68d3a1396d4c594b7b766ec410b126299026191ce38737df",
+  "gzip_sha256": "7463ac1e23380719417c8a801c269ca913f3328659ae2cdaca28d2860d3d8ae9",
+  "raw_bytes": 5320058,
+  "record_counts": {
+    "split": 6,
+    "attempt": 90,
+    "cell": 90,
+    "complete": 1
+  },
+  "prelaunch_sha256": "10d3a1831de5838ab6e8872308d1fac0b78da009da204856c5406288c06a93c4",
+  "analysis_code_sha256": "7006e48b912a819d4d4f0dcd18ed23ab834b998fc51ce956ba865aa2f0ebab59"
+}

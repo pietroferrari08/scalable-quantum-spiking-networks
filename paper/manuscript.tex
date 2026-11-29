@@ -1,0 +1,362 @@
+\documentclass[11pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=19mm,top=20mm,bottom=21mm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array,mathtools}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{Ink}{HTML}{233243}
+\definecolor{Accent}{HTML}{173C73}
+\newcommand{\PaperTitle}{Population Scaling and the Stochastic Observation Bottleneck in Quantum Spiking Neural Networks}
+\newcommand{\PaperSubtitle}{A Confirmatory Simulation Study of Temporal Memory Accessibility}
+\newcommand{\PaperByline}{Ferrari Pietro}
+\usepackage[colorlinks,allcolors=Accent]{hyperref}
+\hypersetup{pdftitle={\PaperTitle},pdfsubject={\PaperSubtitle},pdfauthor={\PaperByline},
+  pdfkeywords={stochastic spiking, quantum reservoirs, temporal memory, population scaling}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily STOCHASTIC OBSERVATION IN SPIKING NETWORKS}
+\fancyhead[R]{\footnotesize\sffamily RESEARCH MANUSCRIPT}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\columnsep}{6mm}
+\setlength{\emergencystretch}{1.7em}
+\setlength{\textfloatsep}{12pt plus 3pt minus 3pt}
+\setlength{\dbltextfloatsep}{12pt plus 3pt minus 3pt}
+\raggedbottom
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\ind}{\mathbb{I}}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\suppref}[1]{Supplement~\ref{#1}}
+\begin{document}
+\twocolumn[{%
+\begin{center}
+{\sffamily\bfseries\color{Accent}\small RESEARCH MANUSCRIPT\par}
+\vspace{8pt}
+{\bfseries\LARGE \PaperTitle\par}
+\vspace{5pt}
+{\large \PaperSubtitle\par}
+\vspace{7pt}
+{\small \PaperByline\par}
+{\small Independent Research Project\par}
+\end{center}
+\noindent\begin{minipage}{\textwidth}\small
+\textbf{Abstract.} A stochastic spiking module can carry temporal signal in its conditional state while communicating only one measured bit per update. We asked whether observing more such modules recovers the decoding performance available to an exact-probability readout. We simulated recurrent networks whose modules retain one local memory qubit and exchange causal classical spikes. Each module used a fresh ancilla for single-shot emission. The dephased control applied an exact classical population update equivalent to computational-basis dephasing at bin boundaries. The originally proposed delayed-XOR endpoint and a subsequent lag-1 spike endpoint failed prespecified development criteria. A separate six-draw development study motivated a frozen mechanistic comparison evaluated on 16 fresh matched synthetic draws. On identical width-128 histories, increasing the terminal observation from 16 to 128 modules raised single-spike accuracy by 6.30 percentage points and exact-probability accuracy by 10.96 points. The gap widened by 4.66 points (paired 95\% confidence interval 3.83--5.49), and the registered compensation criterion failed. Lag 1 narrowed with nearly saturated probability readout, while lags 2, 4 and 8 widened. The pooled coherent--dephased interaction was modest and differed in sign across delays. A separate adaptive stochastic classical model also showed widening. A single measured spike population improved with scale even as the corresponding exact-probability readout improved faster. This conclusion concerns the tested simulations, task distribution and decoders.
+
+\textbf{Keywords.} Spiking neural networks, quantum reservoirs, temporal memory, conditional measurement, population scaling, reproducibility.
+\end{minipage}
+\vspace{15pt}
+}]
+\thispagestyle{plain}
+
+\section{Introduction}
+A recurrent system can use its state to retain a trace of events that have already disappeared from its input. In a spiking system, downstream units interact with those traces through events. The transformation from memory to emission, and from emission probability to a single observed event, can each change what a decoder can extract. A model that preserves a past input internally may consequently perform poorly through its native communication interface. This distinction matters for modular quantum spiking systems, in which a measured ancilla can provide a classical spike while the conditional state of a separate memory qubit survives to the next bin~\citep{chen2026}.
+
+Population scaling gives a natural way to test the accessibility of that retained signal. More observed modules provide more sampled coordinates for each episode. They also provide more exact-probability coordinates to a simulation diagnostic, and the extra coordinates can help the two decoders by different amounts. Increasing the number of observed modules in a fixed simulation differs from building a larger system, where the recurrent graph, input drives, and histories also change. We compare both interventions. All scientific runs were classical CPU simulations and use width to count modules, with local memory fixed at one qubit in the circuit arms.
+
+This project started with a different scientific endpoint. It asked whether network width changes the effect of a local coherence intervention on delayed parity. Development found that the tested spike readouts did not reliably beat order-insensitive shortcuts on that task. A prospectively screened lag-1 copy endpoint retrieved useful signal on average, but the narrow networks failed a paired temporal diagnostic. Those outcomes closed both proposed endpoints. The subsequent mechanistic programme treated the loss between a probability readout and its sampled counterpart as the object of study. It kept the failed parity task as a stress test and used all four registered delays in the confirmatory primary estimate.
+
+Our main question is whether increasing the observed population from 16 to 128 on an unchanged width-128 history narrows the gap between decoding from exact conditional probabilities and decoding from the actual spikes. We also examine which delays account for the result, whether the effect changes under boundary dephasing, and what the independent stochastic and deterministic comparators do. We define ``observation bottleneck'' operationally as a positive accuracy deficit under the one-bit interface and specified fitted heads. Its size depends on the classification task, conditioning, finite training sample and decoder class.
+
+The study contributes a simulation framework for quantum spiking networks with classical stochastic controls, a fixed-history method that separates observation scaling from changes in network dynamics, and an empirical characterization of the probability-to-spike decoding gap, with the development finding confirmed on fresh matched draws under the frozen protocol.
+
+\section{Related Work}
+\subsection{Reservoirs and temporal accessibility}
+Liquid-state machines use a driven collection of transient states to support readouts of past inputs~\citep{maass2002}. Approaches to information-processing capacity distinguish delayed linear and nonlinear functions and quantify their reconstruction under specified assumptions~\citep{dambre2012}. This distinction motivates retaining a copy profile and a parity stress task. Successful copy at either operand lag gives only partial evidence for a nonlinear parity decoder. Our episodic classification accuracies are performance measurements at fixed delays and under a particular restricted head.
+
+Quantum reservoir computing uses quantum dynamics to produce features for a fitted readout~\citep{fujii2017}. Spatial multiplexing supplies additional features from parallel reservoirs and can raise performance~\citep{nakajima2019}. Finite sampling changes which signal directions can be resolved~\citep{hu2023}. Weak and projective measurement protocols also trade measurement access against memory preservation in quantum time-series processing~\citep{mujal2023}. These studies motivate measuring both absolute accuracies across population size. They leave the sign of the change in their difference open for the circuit, task and readouts used here.
+
+\subsection{Stochastic quantum spiking and coherence}
+\citet{chen2026} describe quantum spiking modules with measured I/O qubits, persistent conditional memory and local learning. We use that architectural idea with a fixed partial-SWAP ansatz and fit a classical terminal readout. Population-based quantum leaky integrate-and-fire models offer a related precedent with a different reconstruction and decision mechanism~\citep{brand2024}. Outcome-indexed quantum operations on a persistent state also appear in hidden quantum Markov models~\citep{monras2010}, which provide context for the exact diagonal reduction used here.
+
+Coherence and quantum backaction can affect temporal processing in interacting reservoirs under their respective measurement regimes~\citep{palacios2024,franceschetto2026}. In this study, dephasing is a basis-specific change to the local memory at every bin boundary. The resulting difference in later spikes can change the drives of every downstream unit. Consequently the closed-loop coherent--dephased contrast concerns the total network response to the intervention. Our analysis evaluates that response on matched draws and distinguishes it from a change made only at observation time.
+
+\section{Mathematical Framework}
+\subsection{Classical recurrence}
+Let $N$ be the number of modules, $t=0,\dots,23$ a bin, and $x_t\in\{(1,0),(0,1)\}$ the one-hot representation of the input bit. The implemented network computes
+\begin{equation}
+ h_{i,t}=b_i+g\sum_a A_{ai}x_{a,t}+r\sum_j W_{ji}s_{j,t-1},
+ \label{eq:drive}
+\end{equation}
+with $s_{j,-1}=0$. The bias is uniform on $[-0.25,0.25]$. Each column of $A$ has independent signs with magnitude $1/\sqrt{2}$. Each receiver has eight distinct non-self presynaptic units sampled without replacement, with signed weights of magnitude $1/\sqrt{8}$. Signs, graph, biases and circuit angles stay fixed within a network draw. At these widths the expected out-degree is eight and the non-self connection density is $8/(N-1)$. This keeps the squared input weight sum at one per receiver, while total recurrent state and density can change with width. The circuit arms use $(g,r)=(0.5,0.75)$ in closed loop. Open-loop conditions set $r=0$. The recurrence uses the previous committed outputs. The continuous echo comparator uses its continuous activation in place of $s$ in Eq.~\eqref{eq:drive}.
+
+\subsection{Local conditional quantum instrument}
+A module begins each episode with memory $\rho_{i,0}=\ket{0}\bra{0}$, a unit-trace density operator on a two-dimensional complex space. For the bin's classical drive $h$, a fresh ancillary qubit prepared in $\ket{0}$ receives an $X$ rotation, the memory receives a $Y$ rotation, and a partial SWAP couples them. With the ancilla first in the tensor product,
+\begin{align}
+ u(h)&=\tfrac12(1+\tanh h),\qquad R_k(\theta)=e^{-i\theta\sigma_k/2},\notag\\
+ U_i(h)&=e^{-i\gamma_i\mathrm{SWAP}}
+         \bigl(R_x(\pi u(h))\otimes R_y(\beta_i)\bigr).
+ \label{eq:unitary}
+\end{align}
+The partial-SWAP factor is $\cos\gamma_i I-i\sin\gamma_i\,\mathrm{SWAP}$. The magnitudes $\lvert\beta_i\rvert$ and $\gamma_i$ are sampled uniformly from $[\pi/8,3\pi/8]$. The sign of $\beta_i$ is sampled independently. Measuring the ancillary qubit in the computational basis induces operators on memory~\citep{kraus1971},
+\begin{align}
+ K_y(h)&=(\bra{y}\otimes I)U_i(h)(\ket{0}\otimes I),\quad y\in\{0,1\},\notag\\
+ F_y(h,\rho)&=K_y(h)\rho K_y(h)^\dagger,\qquad p_y=\tr F_y.
+ \label{eq:kraus}
+\end{align}
+Here $\sum_yK_y^\dagger K_y=I$, since the two orthogonal ancilla outcomes sum to the identity and $U_i$ is unitary. The simulator computes both masses and samples one bit $s_{i,t}=\ind[\xi_{i,t}<p_1]$ using an addressed uniform $\xi_{i,t}\in[0,1)$. In finite precision the denominator for the comparison is the sum of the two computed masses. Only the sampled branch is carried forward,
+\begin{equation}
+ \rho_{i,t+1}=\mathcal E\!\left(\frac{F_{s_{i,t}}(h_{i,t},\rho_{i,t})}{p_{s_{i,t}}}\right).
+ \label{eq:update}
+\end{equation}
+This conditioning is the measurement backaction implemented in the simulator. Under C, $\mathcal E$ is the identity. A conditional trajectory starting pure stays pure, so the code stores a local ket and normalizes $K_s\psi$ by its Euclidean norm. The reset control replaces the posterior by $\ket{0}\bra{0}$ between bins. Each module exchanges classical outputs and retains only its local state. No Hilbert-space tensor product across network modules is simulated.
+
+\begin{figure*}[!t]
+\centering\resizebox{.96\textwidth}{!}{\input{figures/architecture}}
+\caption{Implemented quantum module and observation interface. A classical drive combines the current one-hot input with prior outputs. The local instrument evaluates two outcome branches, commits one measured ancilla bit, and updates the conditional local memory. C preserves the posterior and D dephases it. The terminal probability readout branches from the instrument before sampling and is available to the simulator. The network receives the committed bit. Terminal masks expose only selected coordinates to the scoring heads.}
+\label{fig:architecture}
+\end{figure*}
+
+\subsection{Exact diagonal control}
+The D intervention applies $\mathcal D(\rho)=\sum_k P_k\rho P_k$ after each draw, where $P_k=\ket{k}\bra{k}$. This map removes computational-basis off-diagonals and leaves populations. Therefore the incoming memory in every D bin is diagonal. Write $q_j=\rho_{jj}$ and $T_y[k,j]=\lvert (K_y)_{kj}\rvert^2$. Expanding Eq.~\eqref{eq:kraus} gives $(F_y)_{kk}=\sum_jT_y[k,j]q_j$, and hence
+\begin{equation}
+ p_y=\mathbf 1^\top T_y q,\qquad q'=T_y q/p_y.
+ \label{eq:diagonal}
+\end{equation}
+The $T_y$ are nonnegative and $\sum_y\mathbf 1^\top T_y=\mathbf 1^\top$. Thus $T_y[k,j]$ is a joint classical mass for the outcome and next population index given the current index and drive. With a matched drive and uniform draw, this filter equals the boundary-dephased density-matrix calculation at every step. The simulator audits the normalized branches and matches independent small-system fixtures. This equivalence compares two implementations of D. The C trajectory has its own posterior and can emit different spikes, so the C--D comparison allows subsequent drives to differ.
+
+\subsection{Independent classical models}
+The nonlinear Bernoulli comparator updates $z'=0.5z+0.5\tanh(h+0.7z)$ and samples from $p=(1+z')/2$. The echo comparator uses the same form for $z'$, uses the continuous output for feedback, and exposes it to a continuous readout. The spiking comparator hence has an exact probability tier, while echo has no Bernoulli observation gap.
+
+For LIF and the adaptive stochastic model, let $v^*=\alpha v+(1-\alpha)(1+2h)$ with $\alpha=e^{-1/4}$. LIF emits $\ind[v^*\ge1]$. Its probability tier equals this deterministic bit. The adaptive model emits with $p=[1+\exp(-4(v^*-1-a))]^{-1}$ and updates $a'=e^{-1/8}a+0.25s$. For both voltage models $v'=0$ on a spike and $v'=v^*$ otherwise. States and adaptation start at zero. Table~\ref{tab:settings} reports the frozen study settings. Family-specific settings originated in development and remain unchanged in the independent cohort. Their comparisons contextualize mechanism under specified models and observation policies.
+
+\begin{table}[t]
+\centering\small
+\caption{Registered closed-loop gains and regularization. Reset uses C settings. Open conditions set the recurrent gain to zero. The common-penalty sensitivity uses $\lambda=0.01$.}
+\label{tab:settings}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Family & $g$ & $r$ & $\lambda$ \\\midrule
+C and D & 0.50 & 0.75 & 0.01 \\
+Nonlinear Bernoulli & 1.50 & 0.25 & 0.0001 \\
+Adaptive stochastic & 0.50 & 0.25 & 0.10 \\
+Deterministic LIF & 1.50 & 0.25 & 0.10 \\
+Continuous echo & 1.50 & 0.75 & 0.0001 \\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Computation and observations}
+At fixed local memory dimension the numerical update has constant cost per module and bin. The state alone requires $O(N)$ storage per trajectory. More generally a $d$-dimensional conditional ket or diagonal population vector requires $O(d)$ local state, with $d=2^m$ for $m$ memory qubits. A direct implementation with cached $d\times d$ branch matrices has $O(d^2)$ local matrix--vector work per bin. In this study the one-qubit branch has a specialized scalar update. Fixed fan-in would allow $O(8N)$ recurrence work per bin with sparse adjacency, whereas the actual scientific cells use dense products through width 128, with $O(N^2)$ recurrence work per episode-bin and a dense weight array. Neither bound includes multiepisode batching, repeated diagnostics, fit work or archived predictions. Width 256 and 512 pilot timings establish feasibility context only for those sizes.
+
+Each binary module has one committed outcome per bin. A parent trajectory has $24N$ such events in the quantum arms, of which $M$ terminal bits go to the primary spike head. In a controlled simulation sensitivity the terminal mean over $K$ bits includes the committed bit and $K-1$ additional conditional draws, leaving the preceding trajectory in place. It exposes $MK$ bits before averaging. Exact probabilities, the memory state and these repeat-conditioned draws are simulator diagnostics. Experimentally estimating analogous probabilities would entail specifying additional preparations, accessible histories and measurement resources.
+
+\section{Experimental Methods}
+\subsection{Episodes, cohorts and frozen roster}
+Each episode contains 24 bins indexed from zero. The target at lag $\ell\in\{1,2,4,8\}$ is the bit at position $23-\ell$. The auxiliary XOR target is the parity of positions 19 and 15. Inputs are generated from fair binary streams, with exact balance of the four XOR-operand strata in the specified splits. The readouts receive terminal representations at bin 23. Each row belongs to a fit or score partition. Episode coordinates, graph draws and terminal sampling addresses are kept matched for within-draw comparisons where applicable. Fit and score partitions and the complete development and confirmation cohorts use disjoint registered addresses.
+
+The mechanistic development cohort used six new joint draws, each with 1,024 fit and 2,048 score episodes. A preassigned 1,024-episode balanced subset of each score partition served as a sensitivity at the planned confirmatory score size. The confirmation used 16 fresh joint draws with 1,024 fit and 1,024 held-out score episodes per draw. Both cohorts used 34 scientific cells per draw. At each of widths 16, 32, 64 and 128, two C/D arms in open and closed mode and four independent classical arms in closed mode account for 32 cells. Width-16 reset with and without feedback supplies two more. The resulting rosters contain 204 and 544 cells. A full disposable rehearsal preceded confirmation and is separate from both analytical cohorts.
+
+The confirmation froze source, settings and statistical rules before the confirmatory cohort was instantiated. A supervised local software custodian registered realized split and replay hashes before the execution workers could access the score inputs. Graph addresses vary by width within a draw. The same project and simulator evaluated a freshly addressed cohort. Independence applies at the level of joint draws, and model selection, head settings and the estimand stayed fixed during confirmation. With a finite binary alphabet occasional identical strings can occur across distinct cohorts by chance. The audit counted 15 distinct confirmation score strings present somewhere in the development fit or score sets. All 32 confirmatory split fingerprints were distinct, and no fit and score pair within a confirmatory draw shared an identical 24-bit string.
+
+\subsection{Readout tiers and fit}
+The terminal features for C and D include their actual bits, exact $p_1$, a terminal $p_1$ recomputed with external-only drive on the same pre-bin memory, and privileged coordinates of the incoming memory. The Bloch measurement uses $(\tr(X\rho),\tr(Y\rho),\tr(Z\rho))$ and variants using $Z$ or an addressed axis. D has vanishing transverse components. Fixed-rate and current-symbol controls probe accessible shortcuts. Other diagnostics include $K=4$ and 16 conditional averages, a random 16-coordinate projection, prefixes of 256 or 512 fit episodes, and reuse of the spike-fitted head on probability features. The registered full-width primary uses native features and all 1,024 fit episodes. Projection has no access to labels and changes the represented directions as well as dimensionality.
+
+The fitted readout is an affine ridge classifier with separate one-hot score pairs for the binary tasks. Let $X$ be the fit feature matrix after centering and standardizing columns whose fit standard deviation exceeds $10^{-12}$. Let $Y$ contain the one-hot labels and $\bar{Y}$ their column means. The implementation solves
+\begin{equation}
+ \hat B=\arg\min_B\bigl\{\lVert XB-(Y-\bar Y)\rVert_F^2
+                      +n_{\mathrm{fit}}\lambda\lVert B\rVert_F^2\bigr\}.
+ \label{eq:ridge}
+\end{equation}
+The intercept is the fit-label mean because the active features are centered. Predictions use class 1 when its score exceeds the class-0 score by more than $10^{-10}$. Otherwise the decision is class 0. All means, scales and active-coordinate masks come from fit. The primary refits for each arm, tier, and observation mask. Thus a native observation-width change enables a different fitted linear function as well as observing more units. Comparing tiers with a shared head and projecting each observation budget to a fixed dimension probe these effects from different directions.
+
+\subsection{Fixed histories and natural widths}
+Fixed-history scaling first simulates each closed-loop width-128 parent using every module. It then masks only the terminal feature array. Four label-free ordered permutations provide nested prefix panels for each restricted observation budget $M$ in $\{16,32,64\}$. The full observation uses one panel. An episode's parent trajectory is invariant across $M$ and across the terminal probability and spike reads. Refit heads use matching fit and score partitions for all panels. C and D each have their own parent trajectory under their specified local boundary channel.
+
+Natural scaling instead builds distinct width-$N$ graphs with the same local rules. Full natural observation scores all $N$ terminal units, and fixed-16 natural observation controls the number supplied to the head. Both natural comparisons change dynamical histories across widths. Holding the terminal observation width fixed controls one source of variation and leaves the change in recurrent system intact. At width 128 the natural full and fixed-history full endpoint are shared.
+
+\subsection{Temporal competence and replay controls}
+A decoder of an isolated past bit can use an order-invariant episode count even when it fails to retrieve the required time position. With marginally fair exchangeable bits under the ensemble used here, the optimal count-only prediction uses majority, with a tied count assigned to class 0. Its analytic accuracy for a copy label is $1/2+\binom{24}{12}/2^{25}=58.0590\%$. A separate empirical count lookup is fit per task and draw. The current-symbol control supplies only the last input. A task-aware causal delay line supplies a positive control for label indexing.
+
+Same-donor paired replay tests order sensitivity while preserving episode ID, total count and current input. For eligible episodes a target swap exchanges the target bit with the first opposite donor in bins 0--7. The matched placebo exchanges the same donor with a same-valued non-target position, preserving the target label. A valid comparison uses the same eligible IDs and common random addresses. We report how often both ordinary and target predictions are correct and the excess flip rate over the placebo. A classifier based on the total count cannot get both opposite labels right on such a pair. Paired episodes share background and noise, so their correctness indicators do not yield a calibrated independent-guess reference. \suppref{sec:supp-replay} specifies the per-target positions.
+
+\subsection{Registered paired estimand and decision rule}
+Let $A^{(e)}_{j,a,\ell}(M,m)$ be the accuracy in percent for draw $j$, boundary arm $a\in\{\mathrm C,\mathrm D\}$, lag $\ell$, tier $e\in\{p,s\}$ and mask $m$ with $M$ observed modules on the closed width-128 parent. Use $J_{16}=4$ and $J_{128}=1$ masks. The registered aggregate accuracy within draw is
+\begin{equation}
+ \bar A^{(e)}_j(M)=\frac{1}{8J_M}
+ \sum_a\sum_{\ell\in\{1,2,4,8\}}\sum_{m=1}^{J_M}
+ A^{(e)}_{j,a,\ell}(M,m).
+ \label{eq:aggregate}
+\end{equation}
+With $G_j(M)=\bar A^{(p)}_j(M)-\bar A^{(s)}_j(M)$, the signed draw-level closure is
+\begin{align}
+ \Delta_j&=G_j(16)-G_j(128)=d_{s,j}-d_{p,j},\notag\\
+ d_{e,j}&=\bar A^{(e)}_j(128)-\bar A^{(e)}_j(16).
+ \label{eq:estimand}
+\end{align}
+Positive $\Delta$ means narrowing. The four copy lags receive equal weight and the XOR target receives zero. We report the mean of the 16 confirmatory draw contrasts and the paired two-sided Student interval
+\begin{equation}
+  \widehat\Delta\ \pm\ t_{0.975,15}\frac{s_\Delta}{\sqrt{16}}.
+\end{equation}
+The same pairing applies to the components. Whole-draw percentile bootstrap intervals use 20,000 resamples at the registered address~\citep{efron1979}. Leave-one-draw-out means assess leverage. For six-draw development intervals the degrees of freedom are five. Episodes, masks, arms and delays are components inside the joint draw. They do not contribute extra degrees of freedom. Secondary intervals are pointwise.
+
+Let $L$ and $U$ denote the paired 95\% interval bounds. Useful compensation requires $L(\Delta)>2\pp$, $L(d_s)>2\pp$, and $L(d_p)>-2\pp$, with full-parent lag-1 probability adequacy in both arms. Recovery of an established starting deficit additionally requires $L(G(16))>0$. Lag-1 adequacy requires mean accuracy below 95\%, an advantage of at least 2 pp over both count baselines, at least 30\% both-correct eligible target pairs, at least 5 pp target-minus-placebo flip excess, and at least 14 of 16 strict per-draw wins over fitted count. Practical widening requires $U(\Delta)<-2\pp$. An interval strictly contained within $(-2,+2)$ pp is practically small. Other intervals retain uncertainty under the registered classifications. All registered lags remain in the primary regardless of a floor or ceiling flag.
+
+\section{Developmental Results}
+\subsection{The original endpoints failed}
+The original endpoint was an interaction between boundary coherence and natural width on decoding XOR of the lag-4 and lag-8 bits. None of the 56 archived synthetic summary conditions met the full competence rule for this task. The subsequent targeted diagnostic gave 49.58--50.46\% for the six closed-loop C/D spike means against an analytic 52.12\% count shortcut. The best C/D privileged affine parity mean in that diagnostic was 52.76\%. The surveyed cyclic-product features did not yield the required diagnostic gain with temporal specificity. These results give weak support for usable joint parity signal under the tested encoders, dynamics and readouts. They leave the optimal nonlinear readout and alternative parameters open.
+
+The proposed fallback lag-1 native spike endpoint diagnosed whether a recent bit could be retrieved. Width-16 C and D reached 63.10\% and 61.34\%, beat empirical count in all six draws, and showed excess target flips of 13.14 and 13.75 pp. They achieved only 27.55\% and 23.10\% both-correct on eligible target pairs, below the prescribed 30\%. At width 64 both arms passed, with 74.65\% and 71.13\% ordinary accuracy and 49.50\% and 42.30\% both-correct. Since promotion required all four arm-by-width cells, the endpoint failed. The descriptive C--D width interaction was $+1.77$ pp [$-1.35,+4.89$] across six draws using 2,048 score episodes. No locked estimate of the original parity interaction or the fallback lag-1 spike interaction followed.
+
+Spiking Heidelberg Digits~\citep{cramer2022} served as a development-only application diagnostic. On two held speakers drawn from the official training data, an ordered four-window ridge achieved 44.23\%, compared with 29.17\% under shuffling and 32.52\% for the strongest same-encoding static ridge. This indicates that coarse timing helped in that specific split. The proposed width-32 C/D reservoirs gained $-0.02$ and $+0.66$ pp relative to their shuffled refits and trailed the static comparison. The small supervised spiking baseline also failed its adequacy gate. The official test distribution stayed sealed, and the independent mechanistic study is synthetic.
+
+\subsection{Local state, emission, and sampling}
+In six earlier diagnostics at open-loop width 64, C lag-4 classification scored 87.37\% with privileged pre-bin XYZ, 81.90\% with exact $p$, and 53.71\% from the committed spikes. The corresponding paired $p$--spike difference was 28.19 pp [25.49, 30.89]. The spike head fell below the 57.60\% empirical count control and achieved only 8.65\% both-correct on eligible target pairs. Under closed loop the same tiers scored 75.71\%, 65.68\% and 53.22\%. These are separate development settings from the main width-128 cohort. The pre-bin XYZ and $p$ feature spaces differ in dimension and relation to the current input. The probabilities and the committed spikes have the same nominal feature count. The diagnostic supports a substantial loss in fitted retrieval across the terminal sampling step in those cases. It does not partition the causes of poor retrieval into independent shares.
+
+Reset and drive controls reinforced the distinction. In width-16 closed reset the lag-1 $p$ head reached 69.29\%, then fell to 50.01\% under an external-only terminal drive on those same histories. Open reset also scored 50.01\%. Classical feedback can therefore carry lag-1 signal in a condition without inter-bin local memory. Removing only terminal feedback preserves earlier recurrence and measurement backaction. Opening the loop changes the entire trajectory and answers a different question.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.98\textwidth]{figures/development-memory.pdf}
+\caption{Temporal memory profiles on the six-draw mechanistic development cohort. Width-128 closed-loop C and D were scored at full terminal observation. Privileged pre-bin Bloch XYZ, a population-only coordinate, actual and external-only exact probabilities, and the committed or conditionally repeated spike tiers access different representations. Higher readout accuracy from XYZ or $p$ indicates retrieval by the specified head on that input. $K=4$ and $K=16$ include the committed bit and conditionally sampled additions. Their extra sampling does not change the preceding history.}
+\label{fig:development}
+\end{figure*}
+
+\subsection{Six-draw population study}
+On the separate mechanistic development cohort, observing 128 instead of 16 modules of the same width-128 parent improved spike readout by 6.78 pp [6.03, 7.52] and probability readout by 11.20 pp [10.12, 12.28]. Signed closure was $-4.43$ pp [$-5.64,-3.21$], and the nested 1,024-example sensitivity was $-4.22$ pp [$-5.26,-3.19$]. Both arms reached full-parent lag-1 probability ceilings. The lag profile in Fig.~\ref{fig:development} shows that the gap depends strongly on delay. At lag 4, C attained 80.10\% with XYZ, 72.30\% with $p$, 54.65\% with committed spikes and 65.58\% at $K=16$. D attained 63.83\%, 55.84\%, 50.85\% and 53.61\% on those tiers. At lag 8, both spike scores were near chance. C and D full-parent spike XOR scores were 49.82\% and 49.71\%, below the 50.83\% fitted count control. This cohort motivated the locked primary test and is reported separately from the independent evidence.
+
+\section{Confirmatory Results}
+\subsection{The observation gap widened}
+Table~\ref{tab:primary} and Fig.~\ref{fig:primary} report the frozen result. The fitted spike accuracy rose from 54.91 to 61.21\%, while exact-$p$ accuracy rose from 65.60 to 76.56\%. The respective paired gains were 6.30 and 10.96 pp. Thus the average gap increased from 10.69 to 15.35 pp. The signed primary estimate was $-4.66$ pp [$-5.49,-3.83$], which meets the prespecified practical-widening criterion. All 16 draw contrasts were negative. The whole-draw bootstrap interval was [$-5.37,-3.88$], and leave-one-draw-out means ranged from $-4.91$ to $-4.47$ pp. Table~\ref{tab:draws} provides the signed paired components.
+
+\begin{table*}[!t]
+\centering\small
+\caption{Fixed-history confirmatory primary and development context. Accuracies $A$ are percentages. Gaps, gains and signed closure are percentage points. Intervals are paired 95\% Student intervals from 16 independent draws or six development draws. The two cohorts are reported separately.}
+\label{tab:primary}
+\begin{tabular}{@{}lll@{}}\toprule
+Quantity & Confirmatory cohort & Mechanistic development, full score set \\\midrule
+$\bar A^{(s)}(16)$ & $54.91\ [54.41,55.42]$ & $54.70\ [53.90,55.50]$ \\
+$\bar A^{(s)}(128)$ & $61.21\ [60.41,62.01]$ & $61.48\ [60.22,62.73]$ \\
+$\bar A^{(p)}(16)$ & $65.60\ [64.79,66.42]$ & $65.21\ [64.14,66.27]$ \\
+$\bar A^{(p)}(128)$ & $76.56\ [76.08,77.05]$ & $76.41\ [75.28,77.55]$ \\
+Spike gain $d_s$ & $+6.30\ [5.86,6.74]$ & $+6.78\ [6.03,7.52]$ \\
+Probability gain $d_p$ & $+10.96\ [10.33,11.59]$ & $+11.20\ [10.12,12.28]$ \\
+Initial gap $G(16)$ & $+10.69\ [10.22,11.16]$ & $+10.51\ [9.66,11.35]$ \\
+Final gap $G(128)$ & $+15.35\ [14.62,16.08]$ & $+14.93\ [13.30,16.57]$ \\
+Signed closure $\Delta$ & $\mathbf{-4.66}\ [-5.49,-3.83]$ & $-4.43\ [-5.64,-3.21]$ \\\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=\textwidth]{figures/primary-summary.pdf}
+\caption{Registered signed closure on unchanged width-128 histories. The left panel shows the 16-draw pooled confirmation estimate and the $\pm 2$ percentage-point practical thresholds. Positive closure means narrowing. The right panel decomposes the primary across delays and separately shows six-draw development context. Bars indicate paired 95\% Student intervals. Delay-specific intervals are pointwise and the registered practical classification applies only to the pooled primary.}
+\label{fig:primary}
+\end{figure*}
+
+The compensation criterion failed on closure and lag-1 headroom. The spike-gain lower bound was $+5.86$ pp, the probability-gain lower bound was $+10.33$ pp, and the starting-gap lower bound was $+10.22$ pp. Both full-parent lag-1 probability heads passed the count, pair and flip conditions, including 16/16 fitted-count wins. Their 99.84\% and 99.97\% accuracies exceeded the 95\% ceiling. C and D made 26 and five errors respectively out of 16,384 held-out score episodes per arm across the 16 draws. Their both-correct rates were 99.72\% and 99.91\%. Target-minus-placebo flip excesses were 99.44 and 99.85 pp. These values establish temporal specificity under the replay assay and leave little probability headroom. Within the tested grid, the first descriptive lag-1 probability competence crossing was at width or observation count 16 in both arms and both layouts. At full width both arms fail the upper adequacy guard. All four lags remain in the primary.
+
+\subsection{Delay and coherence}
+Lag 1 narrowed by 4.47 pp with a spike gain of 16.75 pp and probability gain of 12.28 pp. In contrast, at lag 2 spikes improved 7.77 pp while probabilities improved 21.63 pp. This delay contributed the largest widening ($13.87$ pp). Lag 4 widened by 7.59 pp. At full width its C probability and spike scores were 71.32\% and 53.53\%, compared with 56.01\% and 50.20\% in D. Lag 8 widened by 1.65 pp with a spike-gain interval spanning zero. Both tiers approached chance, so the gap itself gives limited evidence about successful decoding at that delay. Confirmatory XOR signed closure was $-0.04$ pp [$-1.01,+0.93$], with neither a useful closure estimate nor a strong underlying parity signal. Table~\ref{tab:lags} preserves all four lags and Fig.~\ref{fig:temporal} displays absolute accuracies.
+
+\begin{table*}[!t]
+\centering\small
+\caption{Prespecified confirmatory fixed-history delay outcomes. All entries are paired percentage-point contrasts, with pointwise 95\% Student intervals across 16 draws. $\Delta$ pools C and D, and the last column is the C-minus-D closure interaction. The pooled practical classification is in Fig.~\ref{fig:primary}.}
+\label{tab:lags}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Lag & Spike gain & Probability gain & Signed closure $\Delta$ & C$-$D closure \\\midrule
+1 & $+16.75\ [15.68,17.82]$ & $+12.28\ [10.09,14.46]$ & $+4.47\ [2.22,6.73]$ & $+0.75\ [-0.23,1.73]$ \\
+2 & $+7.77\ [6.95,8.59]$ & $+21.63\ [20.65,22.62]$ & $-13.87\ [-14.99,-12.75]$ & $+4.11\ [2.96,5.26]$ \\
+4 & $+0.90\ [0.24,1.57]$ & $+8.49\ [7.53,9.46]$ & $-7.59\ [-8.62,-6.57]$ & $-7.44\ [-8.91,-5.98]$ \\
+8 & $-0.22\ [-0.76,0.32]$ & $+1.43\ [0.78,2.08]$ & $-1.65\ [-2.48,-0.81]$ & $-2.04\ [-3.50,-0.57]$ \\\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.90\textwidth]{figures/confirmation-temporal.pdf}
+\caption{Absolute temporal decoding in the confirmatory cohort. The panels compare 16 and 128 terminal observations from fixed parents and from natural-width networks. Curves distinguish simulator-exact probabilities and committed single-bit readouts in each arm. Intervals are paired across 16 draws and pointwise by delay. Error bars are clipped to the displayed accuracy range. In D the lag-1 upper $t$ limit was 100.02\%.}
+\label{fig:temporal}
+\end{figure*}
+
+The pooled C--D closure difference was $-1.15$ pp [$-1.67,-0.64$]. Its magnitude is within the 2 pp scale of the primary practical margin, although the margin was registered for the aggregate and is not a decision rule for this interaction. Lag 2 favored less widening in C and lag 4 showed more widening in C. At lag 1 the interaction interval included zero. Together, the lag-specific reversals and the widening in D leave limited evidence for a coherence-specific explanation of the pooled result. The smaller six-draw cohort had a pooled C--D difference of $-1.04$ pp [$-1.80,-0.28$] on the full score set and $-0.61$ pp [$-1.63,+0.41$] on its nested subset. These overlapping development comparisons provide context for the precision and delay dependence of the circuit contrast.
+
+\subsection{Natural width and independent classical controls}
+At fixed history the signed closures were $-5.24$ pp in C and $-4.08$ pp in D. The adaptive stochastic model also widened by 1.59 pp [$1.09,2.08$] in magnitude. The nonlinear Bernoulli signed closure was $-0.34$ pp [$-0.88,+0.21$], with a spike-gain interval spanning zero. Deterministic LIF had identical bit and probability features and gained 5.90 pp. Continuous echo gained 5.70 pp to 80.09\% on its native tier. Its continuous interface prevents a matched Bernoulli gap. Figure~\ref{fig:controls} shows all finite-gap comparators across widths.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=\textwidth]{figures/confirmation-controls.pdf}
+\caption{Independent probability-to-spike gaps under fixed-history masking and natural-width full observation. Means pool the four copy delays within the 16 matched draws. The panels separate changing which terminal units are available from changing the recurrent system. The adaptive stochastic control also widens. Deterministic LIF lies at zero because its bit and probability-tier values coincide. Echo uses a continuous output and has no Bernoulli gap.}
+\label{fig:controls}
+\end{figure*}
+
+Under natural full observation, pooled C/D spike and probability gains were 6.72 and 10.30 pp, for closure $-3.58$ pp [$-4.67,-2.49$]. In development the analogous natural closure was $-1.92$ pp [$-3.93,+0.09$]. Fixing the natural observation to 16 units produced spike and probability changes of $+0.42$ and $-0.66$ pp and a closure of $+1.08$ pp [$+0.52,+1.63$] in confirmation. Because the full-width endpoint is shared, this last signed quantity equals the paired natural-full minus fixed-history closure. It follows from subtracting the two gaps at their different width-16 reference histories. It cannot isolate a recurrence-only contribution. The fixed-history doubling comparisons are available at 32 and 64 and the primary tests only the registered difference between 16 and 128.
+
+\subsection{Sensitivity and population geometry}
+A 16-coordinate projection reduced the fixed-history native spike gains to $+0.22$ pp [$-0.35,+0.80$] in C and $+0.30$ pp [$-0.13,+0.73$] in D. Its probability-gain and closure intervals also spanned zero. At full width the native spike head improved with more fit data, from 58.38\% at 256 episodes to 63.00\% at 1,024 in C, and from 55.83\% to 59.43\% in D. Replacing the actual bits by exact $p$ while keeping the spike-trained head fixed raised accuracy to 74.53\% and 69.04\%. Conditional averages at $K=16$ with separate fitted heads reached 75.81\% and 70.01\%. These checks show that the sampled-input deficit persists with fixed weights, while fitted performance still depends on training size and feature geometry.
+
+Full-parent within-input spike covariance participation ratios reached 97.02 in C and 96.92 in D, compared with 72.58 and 59.62 for exact probabilities. The corresponding expected spike-score variance ratio from $K=16$ to $K=1$ complete conditional resampling is $1/16$, and the recorded ratio was about 0.062 in both. The fixed-first diagnostic has a different conditional factor because it retains the first realised bit. Mean signed within-input spike correlations were near zero and mean absolute correlations about 0.038. Near-zero average correlation need not imply that the signal-aligned covariance is small. High participation ratio can reflect sampling variance rather than new directions useful for the target. The deterministic controls have zero within-input variance under identical repeated histories. Correlation and participation ratio are undefined there. \suppref{sec:supp-diagnostics} describes the variance calculation and figure.
+
+A clearly separated post hoc check in the completed AI-based review re-aggregated only the ordinary episodes eligible for each lag's replay. Its closure was $-3.32$ pp [$-4.53,-2.11$]. Eligibility changes the case mix and the interval approaches the practical boundary. The registered estimate uses the full ordinary score partition. Supplementary provenance retains both this scope distinction and the prespecified readout and drive sensitivities.
+
+\section{Discussion}
+\subsection{More sampled units can improve performance and enlarge the gap}
+The primary result is a difference between improvements. Single-spike readout gained 6.30 pp across the four lags, while exact-probability readout gained 10.96 pp on the same fixed parent histories. Each 16-observation read was a restricted view of a simulation in which all 128 modules were already acting on the recurrent graph. Widening those observed arrays therefore left the parent dynamics intact. A comparison of narrow and wide natural networks, even one with the same scaling of synaptic weights, would mix terminal observability with changed recurrent computation. The results of both interventions point toward widening in confirmation, with discernibly different effect sizes.
+
+There are at least two reasons to expect these improvements to differ. Exact probabilities preserve graded distinctions between episodes that one realization may blur. They can also carry those distinctions along directions that become better resolved in a larger feature array. With conditionally independent binary draws the per-neuron noise need not vanish along the fitted score direction, even when signed correlation between neurons is small. Meanwhile an expanded fit feature set can help or hurt finite-data estimation independently of sampling. The shared-head check removes one source of difference and still shows an advantage for $p$. The projection check removes variation in head width at the cost of changing signal geometry. Together they support an observation contribution and leave its fraction of the primary effect unresolved.
+
+In the idealized terminal sampling law here, an optimal decoder of $p$ could generate a binary vector by the same Bernoulli mechanism and reproduce the expected accuracy of a decoder of $s$. This is a statement about the information available to unconstrained decision procedures for a given observation budget. The implemented comparisons use fit-only regularized affine heads and finite score sets. Their accuracies therefore need not respect the same ordering in every case, and the statement supplies no sign for how the observed gap moves as $M$ changes. In particular a widened gap can coexist with worthwhile single-spike improvement.
+
+\subsection{Delay, ceiling and floor}
+The pooled result weights four operationally distinct retrieval regimes equally. Lag 1 has strong rankable signal in the exact probability feature set and reaches a near-perfect full-parent score. Increasing sample count then leaves limited probability headroom compared with the spike tier. This can make the lag-1 gap narrow while lag 2, with more probability headroom, widens. The exact lag-1 competence rule distinguishes order-specific decoding from suitability as a compensation benchmark. Both arms show the former and fail the full-parent ceiling condition for the latter. Near the other extreme, a small long-delay gap can occur when both readouts score near chance. The full profile and component gains are therefore important for interpreting either direction. The held-fixed aggregate evaluates the registered task distribution without selecting the lag with the most favourable outcome.
+
+\subsection{The role of dephasing and classical alternatives}
+Boundary dephasing changes available local memory coordinates and the emission predictions computed from the posterior. The next observed bit then affects future feedback and memory. Matching network draws and random addresses reduces comparison noise, but the implemented procedure never forces identical C and D histories. The pooled C--D closure difference has a narrow interval relative to the wider individual lag contrasts. At lag 2 and lag 4 the interactions point opposite ways. The observed widening in the exact diagonal arm and the independent adaptive stochastic arm shows that boundary coherence is not required for widening. The nonlinear Bernoulli interval spans zero, which shows that stochastic output alone does not determine the size and direction of the effect under these settings.
+
+The deterministic LIF identity isolates the observation distinction by construction. Echo answers how a system with a continuous output and feedback interface fares with the same general fitted-readout approach. Echo provides a strong descriptive comparator and uses a richer per-module observation. These comparisons place the circuit arms in a relevant classical context. They do not establish matched performance at a common physical energy, latency, or communication budget. All model states were propagated on a CPU, including the coherent ket trajectory.
+
+\subsection{Computational and audit evidence}
+The frozen run completed the entire 544-cell roster with 35,168 keyed head or control records. An interruption late in the run stopped one in-progress attempt. Recovery reverified 512 completed checkpoints and finished under the original roster and allocation. The proof of completeness uses draw and condition keys, manifest-bound split and replay identities, and original and restored archive hashes. It does not treat the recovered interruption as an independent replicate. Primary values were also reconstructed from decisions instead of relying only on aggregate table cells.
+
+On the Apple M2 host the production watchdog recorded 1,082.515 s including the interruption. Postflight and a separate final audit added 48.522 and 8.674 s, with 1,139.710 s charged in total based on unrounded times. The production worker and supervisor had a 405.4 MiB conservative memory bound. The separate postflight child peaked at 440.3 MiB. Maximum sampled retained project storage was 5.303 GiB. These observations include different scopes for worker, audit and repository. They are not hardware resource estimates for measured quantum circuits. Energy and human labour were unmeasured.
+
+\section{Limitations}
+\paragraph{Model and task scope.} The experiment uses one local circuit ansatz, one memory qubit, basis-specific boundary dephasing, fixed gains and a signed fixed-fan-in graph law. The task concerns one terminal classification at four prespecified delays in a short synthetic sequence. It says little about arbitrary long streams, input encoders, learned reservoirs, measurement bases, graph distributions or widths beyond 128. The earlier SHD results concern two fixed validation speakers and support no independent application-level inference. Both the negative original benchmarks and the positive spike gain are conditional on these study choices.
+
+\paragraph{Inference and diagnostic scope.} There are 16 independent joint draws. The paired interval estimates variability across new draws from the specified generator. The distribution tails remain imprecisely characterized, and Student and bootstrap intervals are complementary assessments. The lag and comparator decompositions use pointwise intervals among related quantities. The 2 pp practical threshold was registered for the pooled primary. It does not define a universal scale for every readout or effect. The replay-eligible sensitivity is post hoc and conditions on episode content. The fixed-16 random projection can lose useful signal directions, and the alternate head settings leave questions about stronger or optimally trained nonlinear decoders unresolved. A measured accuracy gap is an observable performance effect under the fitted classifiers. Its magnitude is not an estimate of mutual information, accessible information in the quantum-information sense, or channel capacity.
+
+\paragraph{Observation and mechanism.} Exact probabilities and simulator-based resampling conditional on a fixed pre-terminal history provide privileged readout access. If an experimental reset recreates an input but changes earlier outcomes, the repeated terminal observations generally mix histories. C--D comparisons can describe a network-level intervention, while a causal estimate of coherence alone would require more controlled state and drive interventions. Terminal comparisons do not remove stochasticity or backaction already present in the trajectory. Correlation, covariance dispersion and noise along a fixed margin are descriptive, and they do not quantify the role of recurrence in producing a classification result.
+
+\paragraph{Verification and scientific review.} A clean arm64 macOS checkout using pinned dependencies reproduced the registered analyses, controls, figures and archive checks. The archived decisions support complete recounting. Saved numerical features support applying the fitted heads to a 64-episode witness per tier. They do not provide an exhaustive floating-point trajectory trace. Full simulation from an independent implementation and on another platform remains unverified. The confirmation uses fresh draws within the same project. External replication and validation with a separately developed implementation remain open. The AI-based scientific review reconstructed results from shared code and local evidence. Human peer review remains separate.
+
+\section{Future Research}
+A proposed follow-on programme, \emph{Information-Aware Learning in Quantum Spiking Neural Networks}, asks whether learning can improve the accessibility of delayed signals through the committed spike population while preserving useful local memory. The information bottleneck provides a general way to discuss retaining relevance to a target while restricting the information transmitted about an input~\citep{tishby2000}. A later study would need to define the past input, relevant target, accessible representation, conditioning and learning signal. The present fixed-decoder accuracy measurements do not assess an information-bottleneck objective.
+
+A candidate design could compare learning rules that expose only local spike and state variables with rules given privileged simulation diagnostics. Credit assignment via eligibility traces and learning signals has precedent in classical recurrent spiking networks~\citep{bellec2020}, and local learning already has a quantum spiking precedent~\citep{chen2026}. Any proposal would need to account for measurements used to estimate updates, budget comparisons across coherent and classical stochastic arms, and prespecify negative outcomes. Because the measured gap can shrink when the probability head worsens, a future improvement criterion should retain the component accuracies. Such directions remain hypotheses for a distinct programme.
+
+\section{Conclusion}
+Across 16 independent matched draws, observing more units of the same simulated recurrent history improved single-shot temporal decoding and widened the fitted probability-to-spike gap by 4.66 pp. The largest widening occurred at lag 2, lag 1 narrowed near the exact-probability ceiling, and the registered compensation criterion failed. Widening in the exact dephased arm and an independent stochastic classical control constrains a coherence-specific account. The same-history intervention and the natural-width comparison make different claims about scaling. Together with the archived failed parity and lag-1 endpoints, they show why reports on temporal accessibility should give absolute performance, matched resource assumptions and a delay profile alongside any aggregate gap.
+
+\section{Data and Code Availability}
+The \href{https://github.com/pietroferrari08/scalable-quantum-spiking-networks}{project repository} and \href{https://github.com/pietroferrari08/scalable-quantum-spiking-networks/releases/tag/v1.0.1}{v1.0.1 release} contain the frozen protocol, archive inventories, keyed counts, analysis tables, figures and verification instructions. The preserved scientific baseline is snapshot \path{ad009beafe24b43a2a7b19d71f02f425a579a90d}. Separate checksummed archives contain 544 confirmatory and 204 development cells with portable split, execution and figure metadata. The supplied hashes support byte-exact recovery of the original HDF5 evidence. The upstream SHD data retain their own terms~\citep{cramer2022}.
+
+The repository's \code{REPRODUCIBILITY.md} describes a standard-library count route and a full read-only archive route. The former reconstructs primary and guard decisions. The latter verifies payloads, recounts individual decisions and reconstructs fitted-witness predictions, secondary diagnostics and figures. The release supplies the PDF, LaTeX sources and checksums. \suppref{sec:supp-provenance} maps the statistics and figure inputs.
+
+\section{Author Contributions and AI Disclosure}
+Ferrari Pietro is the sole human author. He directed the programme, set resource and release boundaries, made substantive scientific decisions and authorized the frozen evaluation and public release. He accepted the final AI-based scientific review and takes responsibility for the manuscript and publication.
+
+OpenAI Codex contributed to literature discovery, methodological proposals, implementation, simulator and numerical checks, computation and recovery, statistical analysis, figures, documentation, and drafting and revising this manuscript. Codex also drafted the final AI-based scientific review using the project's saved data and implementation. That review checked evidence and interpretation within the shared local research workflow. It differs from human peer review. Ferrari Pietro is responsible for the published claims and disclosure.
+
+\section{Declarations}
+\textbf{Ethics and data.} The confirmatory experiment used synthetic inputs and simulated networks. The earlier development analysis used the existing SHD training data. The project recruited no participants and acquired no new recordings.
+
+\textbf{Funding and competing interests.} The author declares no external funding and no competing interests.
+
+\textbf{Licensing.} Original software uses MIT. Original manuscript, documentation, figures and synthetic evidence use \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Third-party material retains its own terms.
+
+\textbf{Publication status.} This independent research manuscript has not undergone human peer review or independent external replication. It carries no institutional endorsement.
+
+\begingroup
+\small
+\setlength{\bibsep}{2pt}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\endgroup
+\clearpage
+\appendix
+\small
+\input{supplementary/supplement}
+\end{document}

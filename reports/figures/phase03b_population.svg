@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 405" role="img">
+<title>Diversity and conditional correlations</title><desc>Each estimate uses 64 identical-input backgrounds with eight natural trajectories per draw. Curves are draw means.</desc>
+<rect width="1200" height="405" fill="#ffffff"/>
+<text x="35" y="39" fill="#233243" font-size="24" font-weight="700" text-anchor="start" font-family="system-ui,Arial,sans-serif">Diversity and conditional correlations</text>
+<text x="35" y="65" fill="#4a5665" font-size="13" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Each estimate uses 64 identical-input backgrounds with eight natural trajectories per draw. Curves are draw means.</text>
+<text x="35" y="99" fill="#233243" font-size="16" font-weight="650" text-anchor="start" font-family="system-ui,Arial,sans-serif">Spikes</text>
+<text x="35" y="115" fill="#677584" font-size="11" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Participation ratio / N</text>
+<path d="M72.00,295.00 L378.00,295.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="65" y="299.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0</text>
+<path d="M72.00,253.25 L378.00,253.25" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="65" y="257.25" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.25</text>
+<path d="M72.00,211.50 L378.00,211.50" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="65" y="215.5" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.5</text>
+<path d="M72.00,169.75 L378.00,169.75" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="65" y="173.75" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.75</text>
+<path d="M72.00,128.00 L378.00,128.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="65" y="132.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">1</text>
+<path d="M72.00,295.00 L72.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="72.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">16</text>
+<path d="M174.00,295.00 L174.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="174.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">32</text>
+<path d="M276.00,295.00 L276.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="276.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">64</text>
+<path d="M378.00,295.00 L378.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="378.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">128</text>
+<text x="225.0" y="329" fill="#233243" font-size="12" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">Actual network width</text>
+<path d="M72.00,137.66 L174.00,144.33" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M174.00,144.33 L276.00,153.87" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M276.00,153.87 L378.00,168.56" fill="none" stroke="#173c73" stroke-width="2.25" />
+<circle cx="72.00" cy="137.66" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.00" cy="144.33" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="276.00" cy="153.87" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="378.00" cy="168.56" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<path d="M72.00,137.87 L174.00,144.31" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M174.00,144.31 L276.00,154.33" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M276.00,154.33 L378.00,168.36" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<circle cx="72.00" cy="137.87" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.00" cy="144.31" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="276.00" cy="154.33" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="378.00" cy="168.36" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<path d="M72.00,177.09 L174.00,179.03" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M174.00,179.03 L276.00,197.96" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M276.00,197.96 L378.00,202.68" fill="none" stroke="#246f78" stroke-width="2.25" />
+<circle cx="72.00" cy="177.09" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.00" cy="179.03" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="276.00" cy="197.96" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="378.00" cy="202.68" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<path d="M72.00,157.53 L174.00,161.16" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M174.00,161.16 L276.00,175.46" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M276.00,175.46 L378.00,184.47" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<circle cx="72.00" cy="157.53" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.00" cy="161.16" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="276.00" cy="175.46" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="378.00" cy="184.47" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<text x="425" y="99" fill="#233243" font-size="16" font-weight="650" text-anchor="start" font-family="system-ui,Arial,sans-serif">Exact probability</text>
+<text x="425" y="115" fill="#677584" font-size="11" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Participation ratio / N</text>
+<path d="M462.00,295.00 L768.00,295.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="455" y="299.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0</text>
+<path d="M462.00,253.25 L768.00,253.25" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="455" y="257.25" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.25</text>
+<path d="M462.00,211.50 L768.00,211.50" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="455" y="215.5" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.5</text>
+<path d="M462.00,169.75 L768.00,169.75" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="455" y="173.75" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.75</text>
+<path d="M462.00,128.00 L768.00,128.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="455" y="132.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">1</text>
+<path d="M462.00,295.00 L462.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="462.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">16</text>
+<path d="M564.00,295.00 L564.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="564.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">32</text>
+<path d="M666.00,295.00 L666.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="666.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">64</text>
+<path d="M768.00,295.00 L768.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="768.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">128</text>
+<text x="615.0" y="329" fill="#233243" font-size="12" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">Actual network width</text>
+<path d="M462.00,176.93 L564.00,184.87" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M564.00,184.87 L666.00,194.62" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M666.00,194.62 L768.00,200.19" fill="none" stroke="#173c73" stroke-width="2.25" />
+<circle cx="462.00" cy="176.93" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.00" cy="184.87" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="666.00" cy="194.62" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="768.00" cy="200.19" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<path d="M462.00,200.83 L564.00,205.61" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M564.00,205.61 L666.00,215.24" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M666.00,215.24 L768.00,217.06" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<circle cx="462.00" cy="200.83" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.00" cy="205.61" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="666.00" cy="215.24" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="768.00" cy="217.06" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<path d="M462.00,229.19 L564.00,233.32" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M564.00,233.32 L666.00,245.92" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M666.00,245.92 L768.00,246.13" fill="none" stroke="#246f78" stroke-width="2.25" />
+<circle cx="462.00" cy="229.19" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.00" cy="233.32" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="666.00" cy="245.92" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="768.00" cy="246.13" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<path d="M462.00,197.58 L564.00,202.38" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M564.00,202.38 L666.00,212.05" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M666.00,212.05 L768.00,216.78" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<circle cx="462.00" cy="197.58" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.00" cy="202.38" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="666.00" cy="212.05" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="768.00" cy="216.78" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<text x="815" y="99" fill="#233243" font-size="16" font-weight="650" text-anchor="start" font-family="system-ui,Arial,sans-serif">Signed spike correlations</text>
+<text x="815" y="115" fill="#677584" font-size="11" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Mean signed Pearson r</text>
+<path d="M852.00,295.00 L1158.00,295.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="299.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">-0.02</text>
+<path d="M852.00,261.60 L1158.00,261.60" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="265.6" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">-0.01</text>
+<path d="M852.00,228.20 L1158.00,228.20" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="232.2" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.01</text>
+<path d="M852.00,194.80 L1158.00,194.80" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="198.8" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.02</text>
+<path d="M852.00,161.40 L1158.00,161.40" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="165.39999999999998" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.04</text>
+<path d="M852.00,128.00 L1158.00,128.00" fill="none" stroke="#e0e5ec" stroke-width="1" />
+<text x="845" y="132.0" fill="#576675" font-size="11" font-weight="400" text-anchor="end" font-family="system-ui,Arial,sans-serif">0.05</text>
+<path d="M852.00,295.00 L852.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="852.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">16</text>
+<path d="M954.00,295.00 L954.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="954.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">32</text>
+<path d="M1056.00,295.00 L1056.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="1056.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">64</text>
+<path d="M1158.00,295.00 L1158.00,299.00" fill="none" stroke="#cdd5df" stroke-width="1" />
+<text x="1158.0" y="313" fill="#576675" font-size="11" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">128</text>
+<text x="1005.0" y="329" fill="#233243" font-size="12" font-weight="400" text-anchor="middle" font-family="system-ui,Arial,sans-serif">Actual network width</text>
+<path d="M852.00,251.47 L954.00,244.70" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M954.00,244.70 L1056.00,245.68" fill="none" stroke="#173c73" stroke-width="2.25" />
+<path d="M1056.00,245.68 L1158.00,246.61" fill="none" stroke="#173c73" stroke-width="2.25" />
+<circle cx="852.00" cy="251.47" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="954.00" cy="244.70" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1056.00" cy="245.68" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1158.00" cy="246.61" r="3.5" fill="#173c73" stroke="#ffffff" stroke-width="1"/>
+<path d="M852.00,242.77 L954.00,244.92" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M954.00,244.92 L1056.00,246.26" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<path d="M1056.00,246.26 L1158.00,246.07" fill="none" stroke="#a85d15" stroke-width="2.25" />
+<circle cx="852.00" cy="242.77" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="954.00" cy="244.92" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1056.00" cy="246.26" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1158.00" cy="246.07" r="3.5" fill="#a85d15" stroke="#ffffff" stroke-width="1"/>
+<path d="M852.00,243.47 L954.00,243.46" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M954.00,243.46 L1056.00,247.45" fill="none" stroke="#246f78" stroke-width="2.25" />
+<path d="M1056.00,247.45 L1158.00,247.09" fill="none" stroke="#246f78" stroke-width="2.25" />
+<circle cx="852.00" cy="243.47" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="954.00" cy="243.46" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1056.00" cy="247.45" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1158.00" cy="247.09" r="3.5" fill="#246f78" stroke="#ffffff" stroke-width="1"/>
+<path d="M852.00,249.09 L954.00,249.03" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M954.00,249.03 L1056.00,247.68" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<path d="M1056.00,247.68 L1158.00,247.49" fill="none" stroke="#7a4887" stroke-width="2.25" />
+<circle cx="852.00" cy="249.09" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="954.00" cy="249.03" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1056.00" cy="247.68" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<circle cx="1158.00" cy="247.49" r="3.5" fill="#7a4887" stroke="#ffffff" stroke-width="1"/>
+<path d="M35.00,371.00 L60.00,371.00" fill="none" stroke="#173c73" stroke-width="2.5" />
+<text x="67" y="375" fill="#233243" font-size="12" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Coherent</text>
+<path d="M129.40,371.00 L154.40,371.00" fill="none" stroke="#a85d15" stroke-width="2.5" />
+<text x="161.4" y="375" fill="#233243" font-size="12" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Dephased</text>
+<path d="M223.80,371.00 L248.80,371.00" fill="none" stroke="#246f78" stroke-width="2.5" />
+<text x="255.8" y="375" fill="#233243" font-size="12" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Nonlinear Bernoulli</text>
+<path d="M387.50,371.00 L412.50,371.00" fill="none" stroke="#7a4887" stroke-width="2.5" />
+<text x="419.5" y="375" fill="#233243" font-size="12" font-weight="400" text-anchor="start" font-family="system-ui,Arial,sans-serif">Adaptive logistic</text>
+</svg>

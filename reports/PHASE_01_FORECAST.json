@@ -1,0 +1,1447 @@
+{
+  "rate_summary": [
+    {
+      "task": "shd",
+      "family": "C",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 6101886.864681364,
+      "slowest_updates_s": 2392137.618462545,
+      "sample_count": 43
+    },
+    {
+      "task": "shd",
+      "family": "D",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 7130442.558396499,
+      "slowest_updates_s": 3076336.245963372,
+      "sample_count": 43
+    },
+    {
+      "task": "shd",
+      "family": "adaptive",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 31091712.942160483,
+      "slowest_updates_s": 15379163.241707563,
+      "sample_count": 43
+    },
+    {
+      "task": "shd",
+      "family": "echo",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 62079494.875947624,
+      "slowest_updates_s": 20971789.653295524,
+      "sample_count": 43
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0,
+      "median_updates_s": 4707728.21883391,
+      "slowest_updates_s": 2501942.5856030663,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 4686227.983532494,
+      "slowest_updates_s": 1279828.4947053138,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 16,
+      "memories": 2,
+      "feedback": 0.75,
+      "median_updates_s": 2133588.698435362,
+      "slowest_updates_s": 499619.31498848234,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 6537783.520603081,
+      "slowest_updates_s": 2601803.3679824783,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0,
+      "median_updates_s": 7898959.249771535,
+      "slowest_updates_s": 4057512.332237618,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "C",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 7874331.636894282,
+      "slowest_updates_s": 3248050.991371723,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0,
+      "median_updates_s": 5174989.951687287,
+      "slowest_updates_s": 2530442.4762540027,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 5189751.528508233,
+      "slowest_updates_s": 2772253.6809717766,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 16,
+      "memories": 2,
+      "feedback": 0.75,
+      "median_updates_s": 3347117.4261001153,
+      "slowest_updates_s": 1223699.0232310453,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 7324140.55876198,
+      "slowest_updates_s": 3946487.3952800357,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0,
+      "median_updates_s": 9048325.59364032,
+      "slowest_updates_s": 3487419.7668980765,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "D",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 9182205.448318152,
+      "slowest_updates_s": 4093307.846801308,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "adaptive",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 20499590.41844873,
+      "slowest_updates_s": 8918827.578877492,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "adaptive",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 30939654.833114542,
+      "slowest_updates_s": 14646393.57209916,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "adaptive",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 43306873.7499522,
+      "slowest_updates_s": 16966588.229851957,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "adaptive_noaccum",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 22454196.480632387,
+      "slowest_updates_s": 8068014.906838243,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "adaptive_threshold",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 30684309.504217878,
+      "slowest_updates_s": 16448442.242388029,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "echo",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 42249553.9334358,
+      "slowest_updates_s": 17008572.66237814,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "echo",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 64281917.765832804,
+      "slowest_updates_s": 25995460.445297897,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "echo",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 84191602.59272623,
+      "slowest_updates_s": 38884446.73032823,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "lif",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 36193016.14721823,
+      "slowest_updates_s": 19874701.367702674,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "lif",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 61017662.799176544,
+      "slowest_updates_s": 30406531.68514325,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "lif",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 87102986.95863226,
+      "slowest_updates_s": 40015451.27679027,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "nonlinear",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 28866425.08442031,
+      "slowest_updates_s": 10252704.630116994,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "nonlinear",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 41629809.349456266,
+      "slowest_updates_s": 15180001.160613235,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "nonlinear",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 53883936.34785009,
+      "slowest_updates_s": 21220825.297994427,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "qlif",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 22788708.95804164,
+      "slowest_updates_s": 8171481.516650655,
+      "sample_count": 47
+    },
+    {
+      "task": "xor",
+      "family": "qlif",
+      "width": 32,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 31019559.19297018,
+      "slowest_updates_s": 19480872.382462647,
+      "sample_count": 47
+    },
+    {
+      "task": "xor",
+      "family": "qlif",
+      "width": 64,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 37487200.67341646,
+      "slowest_updates_s": 18908478.891509075,
+      "sample_count": 47
+    },
+    {
+      "task": "xor",
+      "family": "reset",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 4603417.956994005,
+      "slowest_updates_s": 2742990.0062944563,
+      "sample_count": 42
+    },
+    {
+      "task": "xor",
+      "family": "zero_coupling",
+      "width": 16,
+      "memories": 1,
+      "feedback": 0.75,
+      "median_updates_s": 4692726.68741785,
+      "slowest_updates_s": 2564802.0450186376,
+      "sample_count": 42
+    }
+  ],
+  "ledger": [
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "C",
+      "condition": "grid",
+      "repetitions": 12,
+      "seconds_before_margin": 147.0686699990183,
+      "seconds_with_2x_margin": 294.1373399980366
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "C",
+      "condition": "timing permutation",
+      "repetitions": 3,
+      "seconds_before_margin": 36.76716749975458,
+      "seconds_with_2x_margin": 73.53433499950916
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "C",
+      "condition": "final refit and score",
+      "repetitions": 8,
+      "seconds_before_margin": 124.64316249330288,
+      "seconds_with_2x_margin": 249.28632498660576
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "D",
+      "condition": "grid",
+      "repetitions": 12,
+      "seconds_before_margin": 115.19825650658458,
+      "seconds_with_2x_margin": 230.39651301316917
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "D",
+      "condition": "timing permutation",
+      "repetitions": 3,
+      "seconds_before_margin": 28.799564126646146,
+      "seconds_with_2x_margin": 57.59912825329229
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "D",
+      "condition": "final refit and score",
+      "repetitions": 8,
+      "seconds_before_margin": 98.03847284175079,
+      "seconds_with_2x_margin": 196.07694568350158
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "adaptive",
+      "condition": "grid",
+      "repetitions": 12,
+      "seconds_before_margin": 21.74074750766158,
+      "seconds_with_2x_margin": 43.48149501532316
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "adaptive",
+      "condition": "timing permutation",
+      "repetitions": 3,
+      "seconds_before_margin": 5.435186876915395,
+      "seconds_with_2x_margin": 10.87037375383079
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "adaptive",
+      "condition": "final refit and score",
+      "repetitions": 8,
+      "seconds_before_margin": 18.62813362369518,
+      "seconds_with_2x_margin": 37.25626724739036
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "count",
+      "condition": "grid",
+      "repetitions": 1,
+      "seconds_before_margin": 0.055202417075634,
+      "seconds_with_2x_margin": 0.110404834151268
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "count",
+      "condition": "timing permutation",
+      "repetitions": 1,
+      "seconds_before_margin": 0.055202417075634,
+      "seconds_with_2x_margin": 0.110404834151268
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "count",
+      "condition": "final refit and score",
+      "repetitions": 1,
+      "seconds_before_margin": 0.06603252102914087,
+      "seconds_with_2x_margin": 0.13206504205828173
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "echo",
+      "condition": "grid",
+      "repetitions": 12,
+      "seconds_before_margin": 15.129029508680105,
+      "seconds_with_2x_margin": 30.25805901736021
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "echo",
+      "condition": "timing permutation",
+      "repetitions": 3,
+      "seconds_before_margin": 3.7822573771700263,
+      "seconds_with_2x_margin": 7.564514754340053
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "echo",
+      "condition": "final refit and score",
+      "repetitions": 8,
+      "seconds_before_margin": 12.753203561063986,
+      "seconds_with_2x_margin": 25.50640712212797
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=16, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 0.7444496252574027,
+      "seconds_with_2x_margin": 1.4888992505148053
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "open-loop same-count and trace, N=16, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 0.227989735576557,
+      "seconds_with_2x_margin": 0.455979471153114
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=16, m=1, r=0",
+      "repetitions": 16,
+      "seconds_before_margin": 4.902109328657389,
+      "seconds_with_2x_margin": 9.804218657314777
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 5.808594002388418,
+      "seconds_with_2x_margin": 11.617188004776835
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 1.9525700015947223,
+      "seconds_with_2x_margin": 3.9051400031894445
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "same-count and trace, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.9942441837920342,
+      "seconds_with_2x_margin": 1.9884883675840683
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 10.413706675171852,
+      "seconds_with_2x_margin": 20.827413350343704
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=16, m=2, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 3.541113497922197,
+      "seconds_with_2x_margin": 7.082226995844394
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=16, m=2, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 25.470149997621775,
+      "seconds_with_2x_margin": 50.94029999524355
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 5.456183505244553,
+      "seconds_with_2x_margin": 10.912367010489106
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 1.8078407510183752,
+      "seconds_with_2x_margin": 3.6156815020367503
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "same-count and trace, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.5726442362938542,
+      "seconds_with_2x_margin": 1.1452884725877084
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 9.641817338764668,
+      "seconds_with_2x_margin": 19.283634677529335
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=64, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 2.0876987467054278,
+      "seconds_with_2x_margin": 4.1753974934108555
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "open-loop same-count and trace, N=64, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 1.1689488813572098,
+      "seconds_with_2x_margin": 2.3378977627144195
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=64, m=1, r=0",
+      "repetitions": 16,
+      "seconds_before_margin": 15.754980646073818,
+      "seconds_with_2x_margin": 31.509961292147636
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "C grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 9.069136982783675,
+      "seconds_with_2x_margin": 18.13827396556735
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 2.7806098689325154,
+      "seconds_with_2x_margin": 5.561219737865031
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "same-count and trace, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.6600294423988089,
+      "seconds_with_2x_margin": 1.3200588847976178
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "C final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 14.829919300973415,
+      "seconds_with_2x_margin": 29.65983860194683
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=16, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 0.7449846204835922,
+      "seconds_with_2x_margin": 1.4899692409671843
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "open-loop same-count and trace, N=16, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 0.28360551927471533,
+      "seconds_with_2x_margin": 0.5672110385494307
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=16, m=1, r=0",
+      "repetitions": 16,
+      "seconds_before_margin": 5.1304153092205524,
+      "seconds_with_2x_margin": 10.260830618441105
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 2.568413986824453,
+      "seconds_with_2x_margin": 5.136827973648906
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.8097871192730963,
+      "seconds_with_2x_margin": 1.6195742385461926
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "same-count and trace, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.20801282706088386,
+      "seconds_with_2x_margin": 0.41602565412176773
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 4.31886463612318,
+      "seconds_with_2x_margin": 8.63772927224636
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=16, m=2, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 1.6116777509450912,
+      "seconds_with_2x_margin": 3.2233555018901825
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=16, m=2, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 10.456613343209028,
+      "seconds_with_2x_margin": 20.913226686418056
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 3.648193501867354,
+      "seconds_with_2x_margin": 7.296387003734708
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 1.139650500845164,
+      "seconds_with_2x_margin": 2.279301001690328
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "same-count and trace, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.3025217635149602,
+      "seconds_with_2x_margin": 0.6050435270299204
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 6.078136004507542,
+      "seconds_with_2x_margin": 12.156272009015083
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=64, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 2.0295005009975284,
+      "seconds_with_2x_margin": 4.059001001995057
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "open-loop same-count and trace, N=64, m=1, r=0",
+      "repetitions": 3,
+      "seconds_before_margin": 1.1758841536939144,
+      "seconds_with_2x_margin": 2.351768307387829
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=64, m=1, r=0",
+      "repetitions": 16,
+      "seconds_before_margin": 14.757305342704058,
+      "seconds_with_2x_margin": 29.514610685408115
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "D grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 6.916468500159681,
+      "seconds_with_2x_margin": 13.832937000319362
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 2.2960746239405125,
+      "seconds_with_2x_margin": 4.592149247881025
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "D",
+      "condition": "same-count and trace, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.711727821151726,
+      "seconds_with_2x_margin": 1.423455642303452
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "D",
+      "condition": "D final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 12.245731327682734,
+      "seconds_with_2x_margin": 24.491462655365467
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.9807160058990121,
+      "seconds_with_2x_margin": 1.9614320117980242
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.32696175249293447,
+      "seconds_with_2x_margin": 0.6539235049858689
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.7437960132956505,
+      "seconds_with_2x_margin": 3.487592026591301
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 1.0022070100530982,
+      "seconds_with_2x_margin": 2.0044140201061964
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.3331552525050938,
+      "seconds_with_2x_margin": 0.6663105050101876
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.7768280133605003,
+      "seconds_with_2x_margin": 3.5536560267210007
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 1.7210644902661443,
+      "seconds_with_2x_margin": 3.4421289805322886
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.5186839972157031,
+      "seconds_with_2x_margin": 1.0373679944314063
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "adaptive",
+      "condition": "adaptive final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 2.7663146518170834,
+      "seconds_with_2x_margin": 5.532629303634167
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive_noaccum",
+      "condition": "adaptive_noaccum grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.22993374872021377,
+      "seconds_with_2x_margin": 0.45986749744042754
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "adaptive_threshold",
+      "condition": "adaptive_threshold grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.12297987286001444,
+      "seconds_with_2x_margin": 0.24595974572002888
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.4960080161690712,
+      "seconds_with_2x_margin": 0.9920160323381424
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.18110463162884116,
+      "seconds_with_2x_margin": 0.3622092632576823
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 0.9658913686871529,
+      "seconds_with_2x_margin": 1.9317827373743057
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.6326394947245717,
+      "seconds_with_2x_margin": 1.2652789894491434
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.21743574854917824,
+      "seconds_with_2x_margin": 0.4348714970983565
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.1596573255956173,
+      "seconds_with_2x_margin": 2.3193146511912346
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.8359155021607876,
+      "seconds_with_2x_margin": 1.6718310043215752
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "echo",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.2632815004326403,
+      "seconds_with_2x_margin": 0.5265630008652806
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "echo",
+      "condition": "echo final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.404168002307415,
+      "seconds_with_2x_margin": 2.80833600461483
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.39804351702332497,
+      "seconds_with_2x_margin": 0.7960870340466499
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.12769938027486205,
+      "seconds_with_2x_margin": 0.2553987605497241
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 0.6810633614659309,
+      "seconds_with_2x_margin": 1.3621267229318619
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.4654765063896775,
+      "seconds_with_2x_margin": 0.930953012779355
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.164071625797078,
+      "seconds_with_2x_margin": 0.328143251594156
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 0.8750486709177494,
+      "seconds_with_2x_margin": 1.7500973418354988
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.7214300064370036,
+      "seconds_with_2x_margin": 1.4428600128740072
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "lif",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.2503077518194914,
+      "seconds_with_2x_margin": 0.5006155036389828
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "lif",
+      "condition": "lif final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.3349746763706207,
+      "seconds_with_2x_margin": 2.6699493527412415
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.9648500047624111,
+      "seconds_with_2x_margin": 1.9297000095248222
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.3191822525113821,
+      "seconds_with_2x_margin": 0.6383645050227642
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.7023053467273712,
+      "seconds_with_2x_margin": 3.4046106934547424
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 1.0082789892330766,
+      "seconds_with_2x_margin": 2.016557978466153
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.2948254959192127,
+      "seconds_with_2x_margin": 0.5896509918384254
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.5724026449024677,
+      "seconds_with_2x_margin": 3.1448052898049355
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 1.334096004255116,
+      "seconds_with_2x_margin": 2.668192008510232
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.448251626919955,
+      "seconds_with_2x_margin": 0.89650325383991
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "nonlinear",
+      "condition": "nonlinear final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 2.3906753435730934,
+      "seconds_with_2x_margin": 4.781350687146187
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.8728969926014543,
+      "seconds_with_2x_margin": 1.7457939852029085
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "equal-time repeats, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.26487399637699127,
+      "seconds_with_2x_margin": 0.5297479927539825
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.4126613140106201,
+      "seconds_with_2x_margin": 2.8253226280212402
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif grid or inherited diagnostic, N=32, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 0.7926595089957118,
+      "seconds_with_2x_margin": 1.5853190179914236
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "equal-time repeats, N=32, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.25964962877333164,
+      "seconds_with_2x_margin": 0.5192992575466633
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif final locked pass, N=32, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 1.3847980201244354,
+      "seconds_with_2x_margin": 2.769596040248871
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif grid or inherited diagnostic, N=64, m=1, r=0.75",
+      "repetitions": 12,
+      "seconds_before_margin": 1.6477940082550049,
+      "seconds_with_2x_margin": 3.2955880165100098
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "equal-time repeats, N=64, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.5132715040817857,
+      "seconds_with_2x_margin": 1.0265430081635714
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "qlif",
+      "condition": "qlif final locked pass, N=64, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 2.7374480217695236,
+      "seconds_with_2x_margin": 5.474896043539047
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "reset grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.64822937711142,
+      "seconds_with_2x_margin": 1.29645875422284
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "reset final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 4.408149346709251,
+      "seconds_with_2x_margin": 8.816298693418503
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "C",
+      "condition": "zero_coupling grid or inherited diagnostic, N=16, m=1, r=0.75",
+      "repetitions": 3,
+      "seconds_before_margin": 0.6905282526277006,
+      "seconds_with_2x_margin": 1.3810565052554011
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "C",
+      "condition": "zero_coupling final locked pass, N=16, m=1, r=0.75",
+      "repetitions": 16,
+      "seconds_before_margin": 5.210141349583864,
+      "seconds_with_2x_margin": 10.420282699167728
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "SNN",
+      "condition": "144 epochs and 48 checkpoint validations",
+      "repetitions": 12,
+      "seconds_before_margin": 264.08996200561523,
+      "seconds_with_2x_margin": 528.1799240112305
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "SNN",
+      "condition": "timing permutation, 3 seeds at 12 epochs",
+      "repetitions": 3,
+      "seconds_before_margin": 53.443465378833935,
+      "seconds_with_2x_margin": 106.88693075766787
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "SNN",
+      "condition": "up to 12 epochs and held-out score",
+      "repetitions": 8,
+      "seconds_before_margin": 179.9556975220654,
+      "seconds_with_2x_margin": 359.9113950441308
+    },
+    {
+      "phase": "02",
+      "task": "shd",
+      "family": "I/O",
+      "condition": "stage training load, shuffle and ledger allowance",
+      "repetitions": 1,
+      "seconds_before_margin": 65.48266441584565,
+      "seconds_with_2x_margin": 130.9653288316913
+    },
+    {
+      "phase": "04",
+      "task": "shd",
+      "family": "I/O",
+      "condition": "archive read/preprocess scaled to 10,420 and ledger allowance",
+      "repetitions": 1,
+      "seconds_before_margin": 66.7465870578528,
+      "seconds_with_2x_margin": 133.4931741157056
+    },
+    {
+      "phase": "02",
+      "task": "xor",
+      "family": "I/O",
+      "condition": "task controls and ledger allowance",
+      "repetitions": 1,
+      "seconds_before_margin": 60,
+      "seconds_with_2x_margin": 120
+    },
+    {
+      "phase": "04",
+      "task": "xor",
+      "family": "I/O",
+      "condition": "task controls and ledger allowance",
+      "repetitions": 1,
+      "seconds_before_margin": 60,
+      "seconds_with_2x_margin": 120
+    }
+  ],
+  "phase_seconds": {
+    "02": 1796.828872284037,
+    "04": 1456.7147246853772,
+    "01": 1050.0,
+    "replay_audit": 36000.0,
+    "contingency": 28800.0
+  },
+  "development_family_seconds": {
+    "shd/C": 367.6716749975458,
+    "shd/D": 287.99564126646146,
+    "shd/adaptive": 54.35186876915395,
+    "shd/count": 0.220809668302536,
+    "shd/echo": 37.82257377170026,
+    "xor/C": 76.42162218200974,
+    "xor/D": 48.893006380065344,
+    "xor/adaptive": 9.765577016863972,
+    "xor/adaptive_noaccum": 0.45986749744042754,
+    "xor/adaptive_threshold": 0.24595974572002888,
+    "xor/echo": 5.25276978733018,
+    "xor/lif": 4.254057575482875,
+    "xor/nonlinear": 8.738968747202307,
+    "xor/qlif": 8.702291278168559,
+    "shd/SNN": 635.0668547688983
+  },
+  "max_per_final_family_job_seconds": {
+    "shd/C": 31.16079062332572,
+    "shd/D": 24.509618210437697,
+    "shd/adaptive": 4.657033405923795,
+    "shd/count": 0.13206504205828173,
+    "shd/echo": 3.1883008902659964,
+    "xor/C": 11.328871747944504,
+    "xor/D": 6.623383245430887,
+    "xor/adaptive": 0.7858673348091543,
+    "xor/echo": 0.44121458707377315,
+    "xor/lif": 0.36138583859428763,
+    "xor/nonlinear": 0.7081729169003665,
+    "xor/qlif": 0.6918634194880724,
+    "shd/SNN": 44.98892438051635
+  },
+  "forecast_seconds_excluding_audit_and_contingency": 4303.543596969408,
+  "forecast_seconds_including_reserved_allowances": 69103.54359696941,
+  "snn_max_fit_epoch_s": 1.3680682501289994,
+  "snn_max_validation_s": 1.3976694580633193,
+  "observed_peak_rss_bytes": 411303936,
+  "time_and_measured_rss_within_caps": true,
+  "precision_sensitivity_unapproved": {
+    "16": {
+      "halfwidth_per_sd": 0.5328623863898307,
+      "halfwidth_at_sd_2_4_6_pp": [
+        1.0657247727796615,
+        2.131449545559323,
+        3.1971743183389845
+      ],
+      "incremental_compute_s_all_required_synthetic": 0.0
+    },
+    "24": {
+      "halfwidth_per_sd": 0.42226296650431666,
+      "halfwidth_at_sd_2_4_6_pp": [
+        0.8445259330086333,
+        1.6890518660172666,
+        2.5335777990259
+      ],
+      "incremental_compute_s_all_required_synthetic": 167.52607272192836
+    },
+    "32": {
+      "halfwidth_per_sd": 0.3605384470670115,
+      "halfwidth_at_sd_2_4_6_pp": [
+        0.721076894134023,
+        1.442153788268046,
+        2.163230682402069
+      ],
+      "incremental_compute_s_all_required_synthetic": 335.0521454438567
+    }
+  }
+}

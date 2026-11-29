@@ -1,0 +1,85 @@
+{
+  "status": "v1.0.1 research manuscript",
+  "scientific_baseline": "ad009beafe24b43a2a7b19d71f02f425a579a90d",
+  "title": "Population Scaling and the Stochastic Observation Bottleneck in Quantum Spiking Neural Networks",
+  "subtitle": "A Confirmatory Simulation Study of Temporal Memory Accessibility",
+  "page_count": 15,
+  "main_text_pages": "1–13 (references begin on page 13)",
+  "supplementary_pages": "14–15",
+  "files": [
+    {
+      "path": "paper/README.md",
+      "bytes": 2034,
+      "sha256": "b826bf34059e00ec868e2a0894b69d1ff45451a3a0531e3eac0de5dba4fd92ee"
+    },
+    {
+      "path": "paper/figures/architecture.tex",
+      "bytes": 1428,
+      "sha256": "4483139210a258fe6cf61f014c90bf1f7ccd550f7d95d3b51118aeafd28fa761"
+    },
+    {
+      "path": "paper/figures/confirmation-controls.pdf",
+      "bytes": 7174,
+      "sha256": "0a607e5a274d8136575e302a6e7d67bd9a560b6aead6c436723939fb345332c3"
+    },
+    {
+      "path": "paper/figures/confirmation-population.pdf",
+      "bytes": 5163,
+      "sha256": "245668d584f3220cf8fdd24d219c9a09a3428b7973abac871bc51ee5bc09e3ed"
+    },
+    {
+      "path": "paper/figures/confirmation-temporal.pdf",
+      "bytes": 10188,
+      "sha256": "bcee8620837f8cadcbe90f78c740d1613b6fb726c0cb908f9cad81962a953a1e"
+    },
+    {
+      "path": "paper/figures/development-memory.pdf",
+      "bytes": 8606,
+      "sha256": "0287838b1844f802b0944cdaddefc3b49b7f6273ed4f61272bc813d91bf702d1"
+    },
+    {
+      "path": "paper/figures/primary-summary.pdf",
+      "bytes": 3946,
+      "sha256": "ca73a8faaf9935ddcb97c6e41d33f23efe98c00823ec8bd793654fac092190e2"
+    },
+    {
+      "path": "paper/manuscript.pdf",
+      "bytes": 364810,
+      "sha256": "908c4ef3d84005709f9982ad41fbd8b8c243e9e42222e90b6d24eceefcfd75e1"
+    },
+    {
+      "path": "paper/manuscript.tex",
+      "bytes": 57173,
+      "sha256": "35ebac077495485cc766f856e5d2d0354e490b833cab6e29c5dfe1295eeeeaf7"
+    },
+    {
+      "path": "paper/prepare_assets.py",
+      "bytes": 6359,
+      "sha256": "e566b0d493185637a3d08abd135955f14bd23be0fe1192ae616898d9c2672851"
+    },
+    {
+      "path": "paper/references.bib",
+      "bytes": 5136,
+      "sha256": "77da6c31b1c8244514b5d9008515a8aad192b7dbefa70b05a51673d9ccf09a9e"
+    },
+    {
+      "path": "paper/supplementary/SOURCE_SHA256SUMS",
+      "bytes": 579,
+      "sha256": "2dc5514c16b836a7a1261fd51d52d598dd9cda500540a525c96e6dd3f6bf86a1"
+    },
+    {
+      "path": "paper/supplementary/draw-table.tex",
+      "bytes": 811,
+      "sha256": "f005d85a24c22e46aa98ac87afe9237e8fc76255d3478e1b91047b6e5523cc7b"
+    },
+    {
+      "path": "paper/supplementary/supplement.tex",
+      "bytes": 9234,
+      "sha256": "16421c5f2e8ea67a63ef0fd2d2372a0c2e1450753fd586ae8f90b44e778384a6"
+    }
+  ],
+  "version": "1.0.1",
+  "author": "Ferrari Pietro",
+  "project": "Independent Research Project",
+  "manuscript_download": "https://github.com/pietroferrari08/scalable-quantum-spiking-networks/releases/download/v1.0.1/sqsn-manuscript.pdf"
+}

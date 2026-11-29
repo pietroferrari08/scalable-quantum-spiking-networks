@@ -1,0 +1,309 @@
+{
+  "candidate_only": true,
+  "design": {
+    "cells_per_draw": [
+      [
+        16,
+        "C",
+        "closed"
+      ],
+      [
+        16,
+        "C",
+        "open"
+      ],
+      [
+        16,
+        "D",
+        "closed"
+      ],
+      [
+        16,
+        "D",
+        "open"
+      ],
+      [
+        16,
+        "nonlinear",
+        "closed"
+      ],
+      [
+        16,
+        "adaptive",
+        "closed"
+      ],
+      [
+        16,
+        "lif",
+        "closed"
+      ],
+      [
+        16,
+        "echo",
+        "closed"
+      ],
+      [
+        32,
+        "C",
+        "closed"
+      ],
+      [
+        32,
+        "C",
+        "open"
+      ],
+      [
+        32,
+        "D",
+        "closed"
+      ],
+      [
+        32,
+        "D",
+        "open"
+      ],
+      [
+        32,
+        "nonlinear",
+        "closed"
+      ],
+      [
+        32,
+        "adaptive",
+        "closed"
+      ],
+      [
+        32,
+        "lif",
+        "closed"
+      ],
+      [
+        32,
+        "echo",
+        "closed"
+      ],
+      [
+        64,
+        "C",
+        "closed"
+      ],
+      [
+        64,
+        "C",
+        "open"
+      ],
+      [
+        64,
+        "D",
+        "closed"
+      ],
+      [
+        64,
+        "D",
+        "open"
+      ],
+      [
+        64,
+        "nonlinear",
+        "closed"
+      ],
+      [
+        64,
+        "adaptive",
+        "closed"
+      ],
+      [
+        64,
+        "lif",
+        "closed"
+      ],
+      [
+        64,
+        "echo",
+        "closed"
+      ],
+      [
+        128,
+        "C",
+        "closed"
+      ],
+      [
+        128,
+        "C",
+        "open"
+      ],
+      [
+        128,
+        "D",
+        "closed"
+      ],
+      [
+        128,
+        "D",
+        "open"
+      ],
+      [
+        128,
+        "nonlinear",
+        "closed"
+      ],
+      [
+        128,
+        "adaptive",
+        "closed"
+      ],
+      [
+        128,
+        "lif",
+        "closed"
+      ],
+      [
+        128,
+        "echo",
+        "closed"
+      ],
+      [
+        16,
+        "reset",
+        "closed"
+      ],
+      [
+        16,
+        "reset",
+        "open"
+      ]
+    ],
+    "delays": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "fit": 1024,
+    "guard": {
+      "closure_lower_gt_pp": 2,
+      "lag1_both_correct_ge_percent": 30,
+      "lag1_ceiling_ge_percent": 95,
+      "lag1_count_excess_ge_pp": 2,
+      "lag1_flip_excess_ge_pp": 5,
+      "lag1_strict_empirical_wins_ge": 14,
+      "positive_starting_gap_lower_gt_pp": 0,
+      "probability_gain_lower_gt_pp": -2,
+      "small_effect_strictly_inside_pp": [
+        -2,
+        2
+      ],
+      "spike_gain_lower_gt_pp": 2,
+      "widening_upper_lt_pp": -2
+    },
+    "head_roster_sha256": "bf3a5c87c5d7d1bae0f5d31e9eb703a668d33a304e82f1efa2e12f40fabc5625",
+    "independent_score": 1024,
+    "primary": {
+      "arm_weights": {
+        "C": 0.5,
+        "D": 0.5
+      },
+      "bootstrap_address": "phase04-confirmatory-bootstrap-v1",
+      "bootstrap_count": 20000,
+      "ci": 0.95,
+      "formula": "G(16)-G(128), G=p accuracy-spike accuracy",
+      "lag_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mask_count": {
+        "128": 1,
+        "16": 4
+      },
+      "mode": "closed",
+      "name": "signed closure",
+      "network": 128,
+      "terminal_shots": 1,
+      "two_sided_paired_t_df": 15
+    },
+    "replicates": 16,
+    "widths": [
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "environment": {
+    "h5py": "3.15.1",
+    "hdf5": "1.14.6",
+    "numpy": "2.3.5",
+    "os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm64",
+    "python": "3.13.7",
+    "python_binary_sha256": "406d73d07e33e164d986326fde00b85c2b8f4ed2c33278142c8431588fe2df14",
+    "scipy": "1.16.3",
+    "thread_requests": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "independent_access": false,
+  "kind": "phase04a candidate only",
+  "protected_release": {
+    "access_root": null,
+    "authorization_sha256": null,
+    "frozen_source_revision": null,
+    "independent_custodian": null,
+    "independent_registration_sha256": null
+  },
+  "rehearsal_evidence_sha256": "ba95ac1070ee3f80dd22003bd3f3f96047e9a83d1a833f78d68ffeb21c2fee45",
+  "report": "reports/PHASE_04A_REHEARSAL.json",
+  "resource": {
+    "archive_inclusive_forecast_bytes": 5837815731,
+    "family_or_single_job_limit_s": 5400,
+    "independent_ceiling_hours": 6,
+    "minimum_free_disk_bytes": 12884901888,
+    "overall_hours": 72,
+    "planning_guard_hours": 2.159,
+    "project_disk_cap_bytes": 6442450944,
+    "single_worker": true,
+    "worker_tree_rss_cap_bytes": 3221225472
+  },
+  "source_files": {
+    "MECHANISTIC_PROTOCOL.md": "d8e9ba2b132df16bac3e703c3bda82b33bc22cdc782e02247c49a137e7fcd67d",
+    "requirements.txt": "d8a77d35037547fc80a444a367b1933f4adf4be8d0342a2e17b45bac4f45c6eb",
+    "scripts/phase03a_watchdog.py": "666f964499f4d24ba6211d7846c84632f156e96fc424a2387995371ba25a7a3e",
+    "scripts/phase03b_figures.py": "348243fc8109efdec4b996cb6f91a88d98615b6fb8baa6c67229a587159f918e",
+    "scripts/phase03b_watchdog.py": "45251b3261ccbf2f8a5a9510a675c31c8dd5921677b6254a61a266659a1bae07",
+    "scripts/phase04a_audit.py": "1034179da2eb94f23c411e1128d5ac07be3f4c29e6f6b296e2ba0d478025026a",
+    "scripts/phase04a_gate.py": "df44e5a5ff089339aff0ee5fe4c524b7b94ab12219d42b25ba1857e8c5a7d3af",
+    "scripts/phase04a_rehearsal.py": "a4a5ab4c6d37307bb66dcfb80aff54389a5fbedcd6a6964f9281aca45b633151",
+    "sqsn/confirmatory.py": "a5dbedf97def4f1ec9821dcdfac8c2e316bf6dab77cec80411eda93da2c254b1",
+    "sqsn/development.py": "6862ac75e85c2d95eac4e27014bc2dc79599816599a4ed81becdb920e3e1391b",
+    "sqsn/development_audit.py": "427d795d6b617df94f1a6cc37071f8a77a768ad230ba81c27a905aa0d6f2a806",
+    "sqsn/development_results.py": "1c43c0996b29d6ae50dfaee9fb5f1ab99e52cd5878ccb36dce3bfda752b48c6f",
+    "sqsn/diagnostics.py": "8adc8830084ff41a04df34474a759263be966f56d1f2884e3a37f4206b846d7f",
+    "sqsn/extension_records.py": "415f6960f062048db1f08fb12d80d86c5a0502b61874d78baa8c7986760754f4",
+    "sqsn/forecast.py": "d87ba8a0db6bd414be98a2ccb139de8a32ec4469a9e0270ccc52a9b7dd913567",
+    "sqsn/mechanistic.py": "66f9a96efe0998a474e2b0603dcc55316a71b0081ad4997673d0d2847a259796",
+    "sqsn/pairing.py": "e89e3979716e4997f49d9a02f5fbafc46faab2becb935e493cf7ff7e0d53eab3",
+    "sqsn/pilot.py": "a60da0a86dcb0c44f5a823cd6f8980528116b3fca0ebc12d0b2a5ed5bc0aa74e",
+    "sqsn/pilot_checks.py": "79ba585dfe3184418046cae918e35ecb1726716b29d2c33872b76844697ca8dd",
+    "sqsn/population.py": "d9c05429eb4a98d6d7d1d638c5c6ba39c5ccfd22da1a1f67557b893ab42b4593",
+    "sqsn/population_stats.py": "d68a0bd74a6391a243d71095b8fbaad09a020ed0d1668c7cbcf40ea44ff441ca",
+    "sqsn/readout.py": "a8614553f8218f0d8a7f4934a775f9e54988537e1a6e46c41925d4be414ac706",
+    "sqsn/reference.py": "d05a213530e570e5f31abfcdb4307f7619340b15fd373ac523cef4add189fe69",
+    "sqsn/rehearsal.py": "377a8d183d9bd6ccd02f2b8d4be39492e3112576e0fc6489c6b67d9496f05c15",
+    "sqsn/reservoir.py": "f5fbc4132b886367bf1416a362f016a1d3b92142111c423df31f0b18f8d1158a",
+    "sqsn/scaling.py": "5c62cc15f1764f45a52c5e08f97c7b6374277f45dbf5f7beec012eb35631e72b",
+    "sqsn/scaling_extension.py": "a5fa97fde16fa168553afc1cf25bc548d9a56c7a7af0fd8cc381acfcba853c88",
+    "sqsn/scaling_pilot.py": "f402f66a54f4822a6b06a5ac36e28affb34692b1bc2280fd0d2289443c77468c",
+    "sqsn/shd.py": "800630640f3837333998dc7328ff332482a9dc7f49a03f74437a655a6a7dc3ab",
+    "sqsn/shd_rehearsal.py": "06025bbf59090e9ea3ec21d031c9586981b72b1baed83ef0eb9c4f2a0d50524b",
+    "sqsn/supervised.py": "fddcdffaccd1296ad14c331d19060a25c3a93512f12c336d2cdf076d0fc532d5",
+    "sqsn/tasks.py": "45ac7dc57169051f00ed308405ee2ea465f7a2d285182c6e8b975d94729f848e"
+  },
+  "status": "awaiting supervisor authorization"
+}

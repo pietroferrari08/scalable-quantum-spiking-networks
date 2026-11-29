@@ -1,0 +1,84 @@
+{
+  "base": "3efe921",
+  "ledger_sha256": "8e4432b33c30514b5a795de71dc3bd90418c80df3232e253a758ba258993d8ef",
+  "preflight_sha256": "e1b3f0d504470410f4417bc96634ece6309cc8557082c57c09246d09cea340cd",
+  "prelaunch_sha256": {
+    "sqsn/scaling_pilot.py": "f402f66a54f4822a6b06a5ac36e28affb34692b1bc2280fd0d2289443c77468c",
+    "sqsn/scaling.py": "5c62cc15f1764f45a52c5e08f97c7b6374277f45dbf5f7beec012eb35631e72b",
+    "sqsn/reservoir.py": "f5fbc4132b886367bf1416a362f016a1d3b92142111c423df31f0b18f8d1158a",
+    "reports/PHASE_03A_PILOT_DESIGN.md": "91784534a6b3ab892be5ae9bb9efad3e95b8a2b1e2acdf4fb8f6a9dd7028b1ec"
+  },
+  "record_counts": {
+    "numeric": 4,
+    "attempt": 46,
+    "timing": 45,
+    "bulk_equivalence": 3
+  },
+  "unclosed_attempts": [
+    {
+      "kind": "attempt",
+      "width": 128,
+      "family": "D",
+      "method": "csr",
+      "mode": "closed",
+      "panel": false,
+      "block": "matrix"
+    }
+  ],
+  "observed_complete_bulk_equivalence_widths": [
+    16,
+    32,
+    64
+  ],
+  "completed_case_wall_sum_s": 63.034810167737305,
+  "completed_case_cpu_sum_s": 53.919382999999996,
+  "global_stopwatch": null,
+  "process_rss_observed_high_water_bytes": 109625344,
+  "path_max_abs": 0.0,
+  "max_legacy_vs_multihead_margin_difference": 6.2727600891321345e-15,
+  "project_working_set_bytes": 1102540800,
+  "free_bytes": 46284800000,
+  "file_clock": {
+    "preflight_created": "2026-11-27T08:05:20+01:00",
+    "ledger_created": "2026-11-27T08:06:14+01:00",
+    "last_ledger_write": "2026-11-27T08:51:01+01:00",
+    "preflight_to_last_write_s": 2741,
+    "ledger_first_to_last_write_s": 2687,
+    "first_recovery_absence_verified_by": "2026-11-27T08:52:53+01:00"
+  },
+  "budget": {
+    "historical_work_and_enclosed_qa_s": 3641.763110583881,
+    "old_development_charge_s": 2590.763110583881,
+    "pilot_conservative_wall_charge_s": 2880,
+    "pilot_authorized_ceiling_s": 2700,
+    "remaining_inherited_development_s": 59329.23688941612,
+    "remaining_proposed_strategy_c_development_s": 11520,
+    "retained_reserves_s": {
+      "replay_audit": 36000,
+      "contingency": 28800
+    },
+    "inactive_original_evaluation_forecast_s": 1057.7246232889702,
+    "work_plus_reserves_current_s": 71321.76311058388,
+    "old_envelope_plus_conservative_pilot_charge_s": 72379.48773387285,
+    "proposal_ceiling_current_with_4h_development_6h_validation_s": 104441.76311058388,
+    "timed_natural_portion_provisional_2x_s": {
+      "development": 822.2132740169764,
+      "validation_using_dev_row_sizes": 2192.568730711937
+    },
+    "timed_natural_dev_2x_s_by_family": {
+      "C": 358.1103175012395,
+      "D": 313.79229600168765,
+      "nonlinear": 28.522907987236977,
+      "adaptive": 64.48387449514121,
+      "lif": 31.193970507010818,
+      "echo": 26.10990752466023
+    },
+    "unpriced": [
+      "full width-128 fixed-history M/K panel and terminal-coin batches",
+      "complete width-128 sparse and open-loop cases and their sustained timing",
+      "fit-prefix/common-lambda/score-repeat sensitivities, manifests and complete study archive",
+      "all widths 256/512/1024"
+    ],
+    "interpretation": "Partial time model only. Uses slower recorded one-pass natural cells, closes C/D open-loop by closed-loop proxy, and uses same larger validation fixture sizes in both phases. The missing matrix must be timed before scientific admission."
+  }
+}
